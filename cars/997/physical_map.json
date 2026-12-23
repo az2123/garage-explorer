@@ -1,0 +1,1658 @@
+{
+  "schema": 1,
+  "about": "Hand-authored. Car coordinates in millimetres: x = rearward from the front-axle centre line, y = toward the car's LEFT (driver side on this US car), z = up from the ground. Every shape is a stand-in box, cylinder or tube placed by position. 'source.kind' is 'manual' (cite pages) or 'general' (shown as 'general knowledge - verify').",
+  "licence": "CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/), not the MIT licence of the code: values in this file were measured from, or fitted to, the 3D model \"2011 Porsche 911 Speedster (997-2)\" by Ddiaz Design (https://sketchfab.com/ddiaz-design). The credit and what was changed are in cars/997/LICENSE.md.",
+  "vehicle": {
+    "name": "2006 Porsche 911 Carrera S Cabriolet (997.1)",
+    "length": 4435,
+    "width": 1808,
+    "height": 1300,
+    "wheelbase": 2350,
+    "frontOverhang": 1045,
+    "rearOverhang": 1040,
+    "frontTrack": 1486,
+    "rearTrack": 1516,
+    "frontTyreRadius": 327,
+    "rearTyreRadius": 332,
+    "frontTyreWidth": 245,
+    "rearTyreWidth": 295,
+    "bodyModel": {"url": "/models/speedster/scene.gltf", "label": "997.2 model", "credit": "\"2011 Porsche 911 Speedster (997-2)\" by Ddiaz Design (sketchfab.com/ddiaz-design), CC BY-NC-SA 4.0. Test model: a 997.2 Speedster, not this car.", "yawDeg": -90, "fit": "wheels", "wheelMaterials": ["P_Tire"], "hideMaterials": ["P_Tire", "P_Chrome_Texture", "pC_5C_89_F4", "p_97_52_A2", "pF_A3_52_F6", "pAC_41_54_35", "p_8B_B2_B7"], "paint": {"material": "P_CarPaint", "color": "#0e0f11", "solidColor": "#b9bec4"}, "offset": [0, 0, 0]},
+    "sources": {"dimensions": {"kind": "general", "note": "length, width, height and wheelbase: not found in the manual"}, "overhangs": {"kind": "general", "note": "split measured on a 997.2 Speedster 3D model fitted to the axles (nose 1056 mm ahead of the front axle, tail 1049 mm behind the rear axle on a 4455 mm model), scaled to this car's 4435 mm; not in the manual. Check with a tape: wheel centre to bumper face, front and rear"}, "track": {"kind": "general", "note": "Carrera S track widths"}, "tyres": {"kind": "general", "note": "from the fitted summer tyres, 245/40R18 and 295/35R18; the manual lists 19-inch sizes for the Carrera S on p. 3168"}}
+  },
+  "overviewPages": [
+    {"page": 2894, "title": "Component locations (table and grid)"},
+    {"page": 4084, "title": "Relay carrier locations"},
+    {"page": 4107, "title": "Fuse layout"},
+    {"page": 4064, "title": "Front compartment wiring overview"},
+    {"page": 4197, "title": "Brake booster, master cylinder, hydraulic unit"},
+    {"page": 4728, "title": "Belt drive layout"},
+    {"page": 4928, "title": "Cylinder numbering"},
+    {"page": 2681, "title": "Convertible-top components"},
+    {"page": 3993, "title": "Vehicle lifting points"}
+  ],
+  "componentHome": {"Water Pump": "cooling", "Water Pump Gasket": "cooling", "Thermostat Gasket": "cooling", "Coolant Temperature Sensor/Switch (For Computer)": "cooling", "Air Cleaner Housing": "intake-exhaust", "Air Filter Element": "intake-exhaust", "Exhaust Manifold Gasket": "intake-exhaust", "Air Flow Meter/Sensor": "intake-exhaust", "Air Temperature Sensor ( Ambient / Intake )": "intake-exhaust", "Throttle Position Sensor": "intake-exhaust", "Absolute Pressure Sensor": "intake-exhaust", "Oxygen Sensor": "intake-exhaust", "Idle Speed/Throttle Actuator - Electronic": "intake-exhaust", "Sensors and Switches - Fuel Delivery and Air Induction": "intake-exhaust", "Fuel Filter": "fuel", "Fuel Pressure": "fuel", "Engine Control Module": "electrical", "Information Bus": "electrical", "Relays and Modules - Computers and Control Systems": "electrical", "Ignition Switch": "electrical", "Ignition Switch Lock Cylinder": "electrical", "Vehicle Speed Sensor": "electrical", "Accelerator Pedal Position Sensor": "interior", "Oil Pressure Gauge": "interior", "Oil Temperature Gauge": "interior", "Front Cross-Member": "front-suspension", "Front Steering Knuckle": "front-suspension", "Rear Cross-Member": "rear-suspension", "Rear Knuckle": "rear-suspension", "Steering Angle Sensor": "front-suspension", "Steering Mounted Controls Assembly": "front-suspension", "Steering Mounted Controls Communication Module": "front-suspension", "Keyless Entry Module": "body", "Keyless Entry Receiver": "body", "Keyless Entry Transmitter": "body", "Keyless Entry Transmitter Battery": "body", "Driver/Vehicle Information Display": "interior", "Memory Positioning Systems": "interior", "Temperature Gauge": "interior", "Console Lamp Switch": "electrical", "Door Switch": "electrical", "A/C Pressure Sensor/Switch - Cooling Fan": "cooling", "Repairs and Inspections Required After a Collision": "interior", "Fuel Gauge Sender": "fuel", "Clutch Switch": "transmission"},
+  "notFittedComponents": {"Navigation Module": "PCM navigation is not fitted", "Navigation Display": "PCM navigation is not fitted", "Global Positioning System Antenna": "PCM navigation is not fitted", "Antenna, Navigation": "PCM navigation is not fitted", "Communications Control Module": "Telephone module is not on the option list", "Cellular Phone Microphone": "Telephone module is not on the option list", "Cellular Phone Transceiver": "Telephone module is not on the option list", "Parking Assist Control Module": "ParkAssist is not on the option list", "Parking Assist Distance Sensor": "ParkAssist is not on the option list", "Neutral Safety Switch": "Tiptronic S only; this car has the six-speed manual", "Shifter A/T": "Tiptronic S only; this car has the six-speed manual", "Torque Converter": "Tiptronic S only; this car has the six-speed manual", "Fluid - A/T": "Tiptronic S only; this car has the six-speed manual", "Fluid Filter - A/T": "Tiptronic S only; this car has the six-speed manual", "Differential Fluid - A/T": "Tiptronic S only; this car has the six-speed manual", "Shift Solenoid": "Tiptronic S only; this car has the six-speed manual", "Transmission Mode Switch": "Tiptronic S only; this car has the six-speed manual", "Sunroof / Moonroof Switch": "Coupe and Targa only; this car is a Cabriolet"},
+  "variants": {"With Ceramic Brakes": {"fits": false, "why": "ceramic brakes (PCCB) are not fitted"}, "Without Ceramic Brakes": {"fits": true}, "Auto Trans": {"fits": false, "why": "Tiptronic S; this car is a manual"}, "Automatic Transaxle": {"fits": false, "why": "Tiptronic S; this car is a manual"}, "Manual Trans": {"fits": true}, "With AWD": {"fits": false, "why": "Carrera 4; this car is rear-wheel drive"}, "Without AWD": {"fits": true}, "GT2": {"fits": false, "why": "GT2 only"}, "Without GT3": {"fits": true}, "Without GT2-RS": {"fits": true}, "Without Speedster": {"fits": true}, "Without Damper Control": {"fits": false, "why": "for cars without PASM; this car has PASM"}, "With Damper Control": {"fits": true}, "With Sport Seat": {"fits": false, "why": "sport seats are not fitted"}, "Without Sport Seat": {"fits": true}, "With Rear Wiper": {"fits": false, "why": "coupe only; this car is a Cabriolet"}, "Without Rear Wiper": {"fits": true}, "Without Leather Interior": {"fits": false, "why": "this car has the leather interior"}, "With Leather Interior": {"fits": true}, "Without Sport Exhaust": {"fits": true}, "Cabriolet": {"fits": true}},
+  "systems": [
+    {
+      "id": "engine",
+      "name": "Engine",
+      "color": "#9b6fe0",
+      "summary": "M97 3.8 L flat-six, behind the rear axle",
+      "location": {"text": "At the very back of the car, behind the rear axle and under the engine lid. The flywheel end faces forward and bolts to the gearbox; the belt drive faces the rear bumper.", "source": {"kind": "manual", "pages": [4928, 4728, 1956]}},
+      "explode": [1500, 0, 350],
+      "shapes": [],
+      "assemblies": [
+        {
+          "id": "engine.general",
+          "name": "Complete engine",
+          "summary": "Removal, disassembly, specifications, compression test and bulletins for the engine as a whole",
+          "location": {"text": "The whole engine. It comes out downward together with the gearbox.", "source": {"kind": "manual", "pages": [1956]}},
+          "shapes": [],
+          "components": ["Engine", "Compression Check", "Overhaul Gasket Set", "Seals and Gaskets", "Tune-up and Engine Performance Checks", "Valve Clearance"],
+          "parts": [],
+          "default": true
+        },
+        {
+          "id": "engine.block",
+          "name": "Crankcase and rotating assembly",
+          "summary": "Crankcase halves, crankshaft, connecting rods, pistons and the two crankshaft seals",
+          "location": {"text": "The centre of the engine on the car's centre line, with the cylinders running out to each side.", "source": {"kind": "general"}},
+          "shapes": [
+            {"id": "engine.crankcase", "label": "Crankcase", "type": "box", "center": [2790, 0, 330], "size": [600, 300, 330], "where": "Centre of the engine, on the car's centre line. Holds the crankshaft and the intermediate shaft.", "source": {"kind": "general"}, "form": "crankcase"}
+          ],
+          "components": ["Cylinder Block Assembly", "Connecting Rod", "Connecting Rod Bearing", "Crankshaft", "Crankshaft, Carrier", "Crankshaft Main Bearing", "Crankshaft Thrust Washer", "Piston", "Piston Ring", "Front Crankshaft Seal", "Rear Crankshaft Main Bearing Seal"],
+          "parts": [
+            {
+              "name": "Rear Crankshaft Main Bearing Seal",
+              "location": {"text": "Crankshaft sealing ring on the flywheel side: the front end of the engine, behind the flywheel. On a manual-gearbox car it can be reached with the gearbox, clutch and flywheel off. The manual's name 'rear' follows the engine, not the car.", "source": {"kind": "manual", "pages": [4694]}},
+              "shapes": [
+                {"id": "engine.rms", "label": "Crankshaft seal, flywheel side (RMS)", "type": "cyl", "axis": "x", "center": [2483, 0, 330], "radius": 48, "length": 12, "where": "Flywheel end of the crankshaft, at the front of the engine.", "source": {"kind": "manual", "pages": [4694]}, "form": "shaft-seal"}
+              ]
+            },
+            {
+              "name": "Front Crankshaft Seal",
+              "location": {"text": "Crankshaft sealing ring on the belt-pulley side: the rear end of the engine, behind the vibration balancer. The manual's name 'front' follows the engine, not the car.", "source": {"kind": "manual", "pages": [4689]}},
+              "shapes": [
+                {"id": "engine.frontseal", "label": "Crankshaft seal, pulley side", "type": "cyl", "axis": "x", "center": [3090, 0, 330], "radius": 40, "length": 10, "where": "Belt-pulley end of the crankshaft, at the rear of the engine.", "source": {"kind": "manual", "pages": [4689]}, "form": "shaft-seal"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "engine.heads",
+          "name": "Cylinder heads and valve train",
+          "summary": "Both cylinder heads, camshafts, lifters, valves, valve covers and VarioCam Plus",
+          "location": {"text": "One head on each side of the engine: cylinders 1–3 on the left (driver side), 4–6 on the right (passenger side). Cylinders 1 and 4 are rearmost.", "source": {"kind": "manual", "pages": [4928]}},
+          "shapes": [
+            {"id": "engine.bank1", "label": "Cylinder bank 1 (cyl. 1–3)", "type": "box", "center": [2790, 292, 330], "size": [540, 284, 250], "where": "Left side of the engine (driver side). Cylinder 1 is rearmost, cylinder 3 frontmost.", "source": {"kind": "manual", "pages": [4928]}, "form": "boxer-bank"},
+            {"id": "engine.bank2", "label": "Cylinder bank 2 (cyl. 4–6)", "type": "box", "center": [2790, -292, 330], "size": [540, 284, 250], "where": "Right side of the engine (passenger side). Cylinder 4 is rearmost, cylinder 6 frontmost.", "source": {"kind": "manual", "pages": [4928, 3180]}, "form": "boxer-bank"}
+          ],
+          "components": ["Cylinder Head Assembly", "Cylinder Head Gasket", "Camshaft, Lifters and Push Rods", "Camshaft", "Camshaft Bearing", "Camshaft Bore Caps", "Camshaft Housing", "Lifter / Lash Adjuster", "Valve", "Valve Cover", "Valve Cover, Cover", "Valve Cover Gasket", "Valve Guide", "Valve Guide Seal", "Valve Seat", "Valve Spring", "Valve Spring Lock", "Valve Spring Retainer", "Valve Spring Seat", "Variable Valve Timing", "Variable Valve Timing Actuator", "Variable Valve Timing Solenoid", "Timing Plate", "Actuators and Solenoids - Engine"],
+          "parts": []
+        },
+        {
+          "id": "engine.timing",
+          "name": "Timing chains",
+          "summary": "Chain from the crankshaft to the intermediate shaft, one chain to each cylinder head, guides and three tensioners",
+          "location": {"text": "The chain for cylinders 4–6 is at the pulley end of the engine (rear of the car), on the right. The chain for cylinders 1–3 is at the other end, on the left. The crankshaft-to-intermediate-shaft chain is in the crankcase.", "source": {"kind": "manual", "pages": [4771], "note": "the manual places the 4–6 chain 'on pulley side'; the 1–3 chain at the flywheel end is inferred from that"}},
+          "shapes": [
+            {"id": "engine.timing.chain13", "label": "Timing chain, cylinders 1–3", "type": "box", "center": [2502, 292, 330], "size": [32, 262, 240], "where": "Flywheel end of the left cylinder head.", "source": {"kind": "general", "note": "end of the engine inferred from the 4–6 chain being on the pulley side (p. 4771)"}, "form": "timing-chain"},
+            {"id": "engine.timing.chain46", "label": "Timing chain, cylinders 4–6", "type": "box", "center": [3076, -292, 330], "size": [32, 262, 240], "where": "Pulley end of the right cylinder head.", "source": {"kind": "manual", "pages": [4771]}, "form": "timing-chain"}
+          ],
+          "components": ["Timing Components", "Timing Chain", "Timing Chain Guide", "Timing Chain Tensioner", "Timing Component Alignment Marks", "Camshaft Gear/Sprocket", "Crankshaft Gear/Sprocket"],
+          "parts": [
+            {
+              "name": "Timing Chain Tensioner",
+              "aliases": ["chain tensioner"],
+              "location": {"text": "Three tensioners. The primary one is on the crankcase in the oil filter area (marked with one ring). The one for bank 1–3 sits on the underside of the engine (two rings). The one for bank 4–6 sits on top of the cylinder head (no marking). They are not interchangeable.", "source": {"kind": "manual", "pages": [4771, 4774]}},
+              "shapes": [
+                {"id": "engine.timing.tensioner13", "label": "Chain tensioner, bank 1–3", "type": "cyl", "axis": "z", "center": [2520, 300, 182], "radius": 22, "length": 50, "where": "Underside of the engine on the bank 1–3 (left) side. Marked with two rings.", "source": {"kind": "manual", "pages": [4774, 4771], "note": "underside per the manual; position along the engine estimated"}, "form": "tensioner"},
+                {"id": "engine.timing.tensioner46", "label": "Chain tensioner, bank 4–6", "type": "cyl", "axis": "z", "center": [3050, -300, 480], "radius": 22, "length": 50, "where": "On top of the cylinder head of bank 4–6 (right), pulley side. No marking.", "source": {"kind": "manual", "pages": [4774, 4771], "note": "on top of the head per the manual; position along the head estimated"}, "form": "tensioner"},
+                {"id": "engine.timing.tensioner0", "label": "Primary chain tensioner", "type": "cyl", "axis": "z", "center": [2560, 110, 150], "radius": 22, "length": 60, "where": "On the crankcase in the oil filter area. Marked with one ring.", "source": {"kind": "manual", "pages": [4771], "note": "'oil filter area' per the manual; drawn low at the flywheel end, which is an estimate"}, "form": "tensioner"}
+              ]
+            },
+            {"name": "Timing Chain Guide", "aliases": ["guide rail"]}
+          ]
+        },
+        {
+          "id": "engine.ims",
+          "name": "Intermediate shaft",
+          "summary": "Chain-driven shaft under the crankshaft that drives both camshaft chains, with its bearing at the flywheel end",
+          "note": "The manual gives two bearing-cover procedures, split at engine number 685 09 790 (p. 4762); check the engine number to know which applies. General knowledge, not in the manual, so verify it for your engine: M97 engines were built with more than one intermediate-shaft bearing, and the later, larger one cannot be replaced without splitting the crankcase.",
+          "location": {"text": "Inside the crankcase below the crankshaft. Its bearing cover is at the flywheel end, behind the clutch and dual-mass flywheel.", "source": {"kind": "manual", "pages": [4762]}},
+          "shapes": [],
+          "components": ["Auxiliary Shaft", "Auxiliary Shaft Cover", "Auxiliary Shaft Seal"],
+          "parts": [
+            {
+              "name": "Auxiliary Shaft Cover",
+              "aliases": ["bearing cover for intermediate shaft"],
+              "location": {"text": "The intermediate-shaft bearing cover, at the flywheel end of the engine. The manual says it can only be removed with the engine installed on manual-gearbox cars; gearbox, clutch and flywheel come off first.", "source": {"kind": "manual", "pages": [4762]}},
+              "shapes": [
+                {"id": "engine.ims.cover", "label": "Intermediate-shaft bearing cover", "type": "cyl", "axis": "x", "center": [2476, 0, 250], "radius": 55, "length": 28, "where": "Flywheel end of the engine (the front), below the crankshaft. The gearbox, clutch and dual-mass flywheel come off to reach it.", "source": {"kind": "manual", "pages": [4762]}, "form": "cover-plate"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "engine.oil",
+          "name": "Oil system",
+          "summary": "Oil pan, pumps, filter, oil/water heat exchanger, senders and the air-oil separator",
+          "location": {"text": "Oil pan under the crankcase; the air-oil separator and the oil/water heat exchanger on the right (cylinder 4–6) side.", "source": {"kind": "manual", "pages": [5034, 4415]}},
+          "shapes": [],
+          "components": ["Engine Lubrication", "Engine Oil", "Engine Oil Pressure", "Oil Cooler", "Engine Oil Filler / Breather Cap", "Oil Level Sensor", "Oil Pan", "Oil Pan Gasket", "Oil Pressure Sender", "Oil Pressure Sensor", "Oil Temperature Sensor/Switch", "Oil Temperature Sensor For ECM", "Oil Pump", "Oil Pump, Housing", "Oil Pump, Housing Gasket", "Oil Pump, Pump Seal", "Oil Pump Cover", "Oil Pump Cover, Cover Gasket", "Oil Filter", "Oil Reservoir", "Oil Reservoir, Reservoir Seal Kit", "Oil Separator", "Positive Crankcase Ventilation", "Positive Crankcase Ventilation Valve"],
+          "parts": [
+            {
+              "name": "Oil Pan",
+              "shapes": [
+                {"id": "engine.sump", "label": "Oil pan", "type": "box", "center": [2790, 0, 150], "size": [470, 280, 30], "where": "Underside of the crankcase, lowest point of the engine.", "source": {"kind": "general"}, "form": "oil-pan"}
+              ]
+            },
+            {
+              "name": "Oil Separator",
+              "aliases": ["oil separator"],
+              "location": {"text": "The air-oil separator, on the right (cylinder 4–6) side of the engine by the bracket for the oil/water heat exchanger. The air cleaner housing comes off first.", "source": {"kind": "manual", "pages": [4415, 4472]}},
+              "shapes": [
+                {"id": "engine.aos", "label": "Air-oil separator", "type": "box", "center": [2540, -230, 540], "size": [90, 110, 150], "where": "Right side of the engine (cylinder 4–6 side), by the bracket for the oil/water heat exchanger.", "source": {"kind": "manual", "pages": [4415], "note": "fore-aft position on that side not confirmed"}, "form": "canister"}
+              ]
+            },
+            {
+              "name": "Oil Level Sensor",
+              "location": {"text": "In the lower part of the oil pan, reached from underneath with the rear underbody panel off.", "source": {"kind": "manual", "pages": [5034]}},
+              "shapes": [
+                {"id": "engine.oillevel", "label": "Oil level sender", "type": "box", "center": [2790, 70, 178], "size": [60, 40, 26], "where": "Lower part of the oil pan.", "source": {"kind": "manual", "pages": [5034], "note": "position on the pan estimated"}, "form": "sensor"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "engine.intake",
+          "name": "Intake manifold",
+          "summary": "Intake distributor and runners to both cylinder heads",
+          "location": {"text": "On top of the crankcase between the two cylinder banks, with the throttle body at its centre.", "source": {"kind": "manual", "pages": [2894]}},
+          "shapes": [],
+          "components": ["Intake Manifold", "Intake Manifold Gasket"],
+          "parts": [
+            {
+              "name": "Intake Manifold",
+              "shapes": [
+                {"id": "engine.plenum", "label": "Intake manifold", "type": "box", "center": [2780, 0, 565], "size": [380, 460, 120], "where": "On top of the crankcase, between the two cylinder banks.", "source": {"kind": "general"}, "form": "intake-manifold"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "engine.accessory",
+          "name": "Accessory belt drive",
+          "summary": "One belt driving the generator, power steering pump, A/C compressor and coolant pump",
+          "location": {"text": "Rear face of the engine, facing the rear bumper.", "source": {"kind": "manual", "pages": [4728], "note": "that this end faces rearward follows from p. 4928"}},
+          "shapes": [
+            {"id": "engine.beltdrive", "label": "Accessory belt drive", "type": "box", "center": [3108, 0, 345], "size": [30, 560, 400], "where": "Rear face of the engine, facing the rear bumper. One belt drives the generator, power steering pump, A/C compressor and coolant pump.", "source": {"kind": "manual", "pages": [4728], "note": "that this end faces rearward follows from p. 4928"}, "form": "accessory-belt"}
+          ],
+          "components": ["Drive Belts, Mounts, Brackets and Accessories", "Drive Belt", "Drive Belt Tensioner", "Idler Pulley", "Harmonic Balancer - Crankshaft Pulley"],
+          "parts": [
+            {
+              "name": "Harmonic Balancer - Crankshaft Pulley",
+              "location": {"text": "The crankshaft pulley (vibration balancer), low in the middle of the belt drive.", "source": {"kind": "manual", "pages": [4728]}},
+              "shapes": [
+                {"id": "engine.crankpulley", "label": "Crankshaft pulley", "type": "cyl", "axis": "x", "center": [3132, -30, 300], "radius": 78, "length": 30, "where": "Belt end of the crankshaft, low in the middle of the belt drive.", "source": {"kind": "manual", "pages": [4728]}, "form": "damper-pulley"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "engine.ignition",
+          "name": "Ignition",
+          "summary": "Six coil-on-plug ignition coils, spark plugs and the knock sensors",
+          "location": {"text": "Coils and plugs are on the outer face of each cylinder head. They are reached with the rear wheels off, behind a shield on each head.", "source": {"kind": "manual", "pages": [4926]}},
+          "shapes": [
+            {"id": "engine.coils1", "label": "Ignition coils and plugs, bank 1", "type": "box", "center": [2790, 448, 295], "size": [470, 28, 60], "where": "Outer face of the left cylinder head, reached from underneath behind the left rear wheel.", "source": {"kind": "manual", "pages": [4926], "note": "reached via the rear wheel area; exact position on the head estimated"}, "form": "coil-row"},
+            {"id": "engine.coils2", "label": "Ignition coils and plugs, bank 2", "type": "box", "center": [2790, -448, 295], "size": [470, 28, 60], "where": "Outer face of the right cylinder head, reached from underneath behind the right rear wheel.", "source": {"kind": "manual", "pages": [4926], "note": "reached via the rear wheel area; exact position on the head estimated"}, "form": "coil-row"}
+          ],
+          "components": ["Ignition System", "Ignition Coil", "Spark Plug", "Ignition Cable", "Ignition Cable Connector", "Ignition Cable, Connector", "Connector", "Ignition Timing", "Number One Cylinder", "Ignition Failure Sensor", "Knock Sensor"],
+          "parts": [
+            {
+              "name": "Knock Sensor",
+              "location": {"text": "One on each cylinder bank. The generator comes off to reach the one on bank 1–3, and the oil separator to reach the one on bank 4–6.", "source": {"kind": "manual", "pages": [4989]}}
+            }
+          ]
+        },
+        {
+          "id": "engine.mounts",
+          "name": "Engine carrier and mounts",
+          "summary": "Cross carrier at the rear of the engine with one mount at each end",
+          "location": {"text": "Across the rear of the engine, behind the number plate and the front muffler.", "source": {"kind": "manual", "pages": [1958]}},
+          "shapes": [],
+          "components": ["Engine Mount"],
+          "parts": [
+            {
+              "name": "Engine Mount",
+              "shapes": [
+                {"id": "engine.carrier", "label": "Engine carrier and mounts", "type": "box", "center": [3168, 0, 470], "size": [50, 820, 70], "where": "Cross carrier at the rear of the engine, behind the number plate and front muffler, with one mount at each end.", "source": {"kind": "manual", "pages": [1958]}, "form": "engine-carrier"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "engine.management",
+          "name": "Sensors and engine management",
+          "summary": "Camshaft and crankshaft position sensors, plus the engine-management descriptions, tests and wiring diagrams",
+          "location": {"text": "Sensors on the engine. The crankshaft speed sensor is on the clutch bell housing, left.", "source": {"kind": "manual", "pages": [2894]}},
+          "shapes": [],
+          "components": ["Computers and Control Systems", "Camshaft Position Sensor", "Crankshaft Position Sensor", "Engine Speed Sensor", "Powertrain Management", "Sensors and Switches - Powertrain Management", "Sensors and Switches - Computers and Control Systems", "Sensors and Switches - Ignition System", "Sensors and Switches - Engine"],
+          "parts": [
+            {
+              "name": "Engine Speed Sensor",
+              "location": {"text": "On the clutch bell housing, left.", "source": {"kind": "manual", "pages": [2894]}},
+              "shapes": [
+                {"id": "engine.speedsensor", "label": "Engine speed sensor", "type": "cyl", "axis": "y", "center": [2470, 175, 195], "radius": 12, "length": 40, "form": "canister", "where": "On the clutch bell housing, left, reading the flywheel.", "source": {"kind": "manual", "pages": [2894], "note": "spot on the bell housing estimated"}}
+              ]
+            },
+            {
+              "name": "Camshaft Position Sensor",
+              "location": {"text": "On the engine: one at the rear left, one at the front right.", "source": {"kind": "manual", "pages": [2894]}},
+              "shapes": [
+                {"id": "engine.camsensor.left", "label": "Camshaft sensor, bank 1 (left)", "type": "cyl", "axis": "x", "center": [3085, 330, 420], "radius": 14, "length": 45, "form": "canister", "where": "On the engine, rear left: the pulley end of the left cylinder head.", "source": {"kind": "manual", "pages": [2894], "note": "grid 16dM: 'on engine rear left / front right'; spot on the head estimated"}},
+                {"id": "engine.camsensor.right", "label": "Camshaft sensor, bank 2 (right)", "type": "cyl", "axis": "x", "center": [2495, -330, 420], "radius": 14, "length": 45, "form": "canister", "where": "On the engine, front right: the flywheel end of the right cylinder head.", "source": {"kind": "manual", "pages": [2894], "note": "grid 16dM: 'on engine rear left / front right'; spot on the head estimated"}}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cooling",
+      "name": "Cooling",
+      "color": "#2f9ae0",
+      "summary": "Front radiators, coolant pipes the length of the car",
+      "location": {"text": "Two radiators sit in the front bumper corners ahead of the front wheels. Coolant pipes run under the floor to the engine at the rear, where the pump and the expansion tank are. The parts list shows a left and a right radiator only; a centre-radiator procedure exists (p. 4632) without saying which cars have it, so none is drawn.", "source": {"kind": "manual", "pages": [4630, 1358, 1983]}},
+      "explode": [-1500, 0, 0],
+      "shapes": [],
+      "assemblies": [
+        {
+          "id": "cooling.radiators",
+          "name": "Radiators and fans",
+          "summary": "The two front radiators, their fans and the fan control",
+          "components": ["Radiator", "Radiator Cooling Fan", "Radiator Cooling Fan Motor Relay", "Fan Blade", "Fan Shroud", "A/C Pressure Sensor/Switch - Cooling Fan"],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Radiator",
+              "shapes": [
+                {"id": "cooling.rad.left", "label": "Radiator, left", "type": "box", "center": [-650, 555, 370], "size": [110, 340, 330], "rot": [0, 25, 0], "where": "Front bumper, left corner, ahead of the left front wheel. Its bracket bolts to the wheel-housing side wall; a fan sits behind it.", "source": {"kind": "manual", "pages": [4630, 1358]}, "form": "heat-exchanger"},
+                {"id": "cooling.rad.right", "label": "Radiator, right", "type": "box", "center": [-650, -555, 370], "size": [110, 340, 330], "rot": [0, -25, 0], "where": "Front bumper, right corner, ahead of the right front wheel. Its bracket bolts to the wheel-housing side wall; a fan sits behind it.", "source": {"kind": "manual", "pages": [4630, 1358]}, "form": "heat-exchanger"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cooling.pump",
+          "name": "Coolant pump and thermostat",
+          "summary": "Belt-driven pump and the thermostat housing on the engine",
+          "components": ["Water Pump", "Water Pump Gasket", "Thermostat", "Thermostat Housing", "Thermostat Gasket"],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Water Pump",
+              "shapes": [
+                {"id": "cooling.pump", "label": "Coolant pump", "type": "cyl", "axis": "x", "center": [3128, 150, 225], "radius": 60, "length": 40, "where": "Belt end of the engine (rear), lower left. Both catalytic converters and the engine carrier come off to reach it.", "source": {"kind": "manual", "pages": [4728, 4624]}, "form": "pulley-unit"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cooling.circuit",
+          "name": "Expansion tank, pipes and coolant",
+          "summary": "Expansion tank in the engine bay, the long coolant pipes and the coolant itself",
+          "components": ["Coolant Reservoir", "Radiator Hose", "Radiator Cap", "Coolant"],
+          "shapes": [
+            {"id": "cooling.pipe.left", "label": "Coolant pipe, left", "type": "tube", "radius": 22, "path": [[-560, 435, 300], [-250, 330, 195], [300, 205, 168], [2250, 205, 172], [2500, 250, 240]], "where": "Under the floor from the left radiator back to the engine.", "source": {"kind": "general", "note": "exact routing not confirmed"}},
+            {"id": "cooling.pipe.right", "label": "Coolant pipe, right", "type": "tube", "radius": 22, "path": [[-560, -435, 300], [-250, -330, 195], [300, -205, 168], [2250, -205, 172], [2500, -250, 240]], "where": "Under the floor from the right radiator back to the engine.", "source": {"kind": "general", "note": "exact routing not confirmed"}}
+          ],
+          "parts": [
+            {
+              "name": "Coolant Reservoir",
+              "shapes": [
+                {"id": "cooling.tank", "label": "Coolant expansion tank", "type": "box", "center": [2960, 500, 700], "size": [220, 160, 240], "where": "Left side of the engine compartment. The filler cap is on top of the tank.", "source": {"kind": "manual", "pages": [1956, 1979, 1983], "note": "side read from the drawing on p. 1956"}, "form": "reservoir"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cooling.sensors",
+          "name": "Coolant temperature sensors",
+          "summary": "Temperature sensors for the engine control unit and the gauge",
+          "components": ["Engine - Coolant Temperature Sensor/Switch", "Coolant Temperature Sensor/Switch (For Computer)", "Temperature Sensor (Gauge)"],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Coolant Temperature Sensor/Switch (For Computer)",
+              "location": {"text": "On the engine.", "source": {"kind": "manual", "pages": [2894]}},
+              "shapes": [
+                {"id": "cooling.tempsensor", "label": "Coolant temperature sensor (NTC)", "type": "cyl", "axis": "z", "center": [3110, 95, 600], "radius": 12, "length": 40, "form": "canister", "where": "On top of the engine at the pulley end, near the centre.", "source": {"kind": "manual", "pages": [2894], "note": "grid 17cN: 'on engine'; spot on the engine estimated"}}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intake-exhaust",
+      "name": "Intake & exhaust",
+      "color": "#e8743b",
+      "summary": "Air cleaner on top of the engine, exhaust below and behind it",
+      "location": {"text": "The air cleaner housing lies across the top rear of the engine bay. Each cylinder bank has an exhaust manifold and its own catalytic converter, then a rear muffler on each side behind the rear wheels and one front muffler across the back behind the number plate.", "source": {"kind": "manual", "pages": [4618, 4734, 1958]}},
+      "explode": [2900, 0, 350],
+      "shapes": [],
+      "assemblies": [
+        {
+          "id": "intake-exhaust.intake",
+          "name": "Air intake",
+          "summary": "Air cleaner, mass air-flow sensor and throttle body",
+          "components": ["Air Cleaner Housing", "Air Filter Element", "Air Flow Meter/Sensor", "Air Temperature Sensor ( Ambient / Intake )", "Throttle Body", "Throttle Position Sensor", "Idle Speed/Throttle Actuator - Electronic", "Variable Induction System", "Absolute Pressure Sensor"],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Air Cleaner Housing",
+              "shapes": [
+                {"id": "intake-exhaust.airbox", "label": "Air cleaner housing", "type": "box", "center": [3170, 0, 725], "size": [200, 500, 130], "where": "On top of the engine at the rear of the engine bay. The mass air-flow sensor is on its right side.", "source": {"kind": "manual", "pages": [1790, 2894]}, "form": "airbox"}
+              ]
+            },
+            {
+              "name": "Throttle Body",
+              "shapes": [
+                {"id": "intake-exhaust.throttle", "label": "Intake elbow and throttle body", "type": "cyl", "axis": "x", "center": [3000, 0, 640], "radius": 45, "length": 110, "where": "Centre of the intake manifold, fed from the air cleaner housing.", "source": {"kind": "manual", "pages": [2894]}, "form": "throttle-body"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "intake-exhaust.exhaust",
+          "name": "Exhaust",
+          "summary": "Manifolds, catalytic converters, mufflers and tailpipes",
+          "paths": [["Engine, Cooling and Exhaust", "Exhaust System"]],
+          "components": ["Exhaust Manifold Gasket", "Muffler", "Catalytic Converter"],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Exhaust Manifold",
+              "shapes": [
+                {"id": "intake-exhaust.manifold.left", "label": "Exhaust manifold, bank 1", "type": "tube", "radius": 30, "path": [[2560, 335, 185], [2790, 345, 172], [3040, 345, 190]], "where": "Under the left cylinder head.", "source": {"kind": "manual", "pages": [4618]}},
+                {"id": "intake-exhaust.manifold.right", "label": "Exhaust manifold, bank 2", "type": "tube", "radius": 30, "path": [[2560, -335, 185], [2790, -345, 172], [3040, -345, 190]], "where": "Under the right cylinder head.", "source": {"kind": "manual", "pages": [4618]}}
+              ]
+            },
+            {
+              "name": "Catalytic Converter",
+              "shapes": [
+                {"id": "intake-exhaust.cat.left", "label": "Catalytic converter, bank 1", "type": "cyl", "axis": "x", "center": [3170, 345, 215], "radius": 55, "length": 180, "where": "Flanged to the left exhaust manifold. One oxygen sensor before and one after it.", "source": {"kind": "manual", "pages": [4618, 4505], "note": "exact position behind the manifold not confirmed"}, "form": "catalyst"},
+                {"id": "intake-exhaust.cat.right", "label": "Catalytic converter, bank 2", "type": "cyl", "axis": "x", "center": [3170, -345, 215], "radius": 55, "length": 180, "where": "Flanged to the right exhaust manifold. One oxygen sensor before and one after it.", "source": {"kind": "manual", "pages": [4618, 4506], "note": "exact position behind the manifold not confirmed"}, "form": "catalyst"}
+              ]
+            },
+            {
+              "name": "Muffler",
+              "shapes": [
+                {"id": "intake-exhaust.muffler.left", "label": "Muffler, left", "type": "box", "center": [2970, 665, 370], "size": [300, 230, 230], "where": "Behind the left rear wheel, on a holder bolted to the cylinder head. Per p. 3179 the left muffler takes the gas from bank 4–6, so the flow crosses sides.", "source": {"kind": "manual", "pages": [4734, 3179]}, "form": "muffler"},
+                {"id": "intake-exhaust.muffler.right", "label": "Muffler, right", "type": "box", "center": [2970, -665, 370], "size": [300, 230, 230], "where": "Behind the right rear wheel, on a holder bolted to the cylinder head. Per p. 3179 the right muffler takes the gas from bank 1–3, so the flow crosses sides.", "source": {"kind": "manual", "pages": [4734, 3179]}, "form": "muffler"},
+                {"id": "intake-exhaust.frontmuffler", "label": "Front muffler", "type": "box", "center": [3265, 0, 400], "size": [130, 560, 150], "where": "Across the back of the engine, behind the number plate. It comes off before the engine carrier.", "source": {"kind": "manual", "pages": [1958]}, "form": "muffler"}
+              ]
+            },
+            {
+              "name": "Exhaust Pipe",
+              "shapes": [
+                {"id": "intake-exhaust.tips.left", "label": "Tailpipes, left pair", "type": "box", "center": [3293, 470, 270], "size": [130, 210, 100], "where": "Out through the rear bumper, left of centre, low.", "source": {"kind": "general", "note": "placed against the 997.2 model's own part"}, "form": "tailpipes"},
+                {"id": "intake-exhaust.tips.right", "label": "Tailpipes, right pair", "type": "box", "center": [3293, -470, 270], "size": [130, 210, 100], "where": "Out through the rear bumper, right of centre, low.", "source": {"kind": "general", "note": "placed against the 997.2 model's own part"}, "form": "tailpipes"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "intake-exhaust.emissions",
+          "name": "Secondary air and oxygen sensors",
+          "summary": "Secondary air injection and the four oxygen sensors",
+          "paths": [["Powertrain Management", "Emission Control Systems"]],
+          "components": ["Oxygen Sensor"],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Air Injection Pump",
+              "shapes": [
+                {"id": "intake-exhaust.sap", "label": "Secondary air pump", "type": "box", "center": [2600, 330, 520], "size": [110, 110, 90], "where": "Under the intake distributor on the left (cylinder 1–3) side.", "source": {"kind": "manual", "pages": [4480, 2894]}, "form": "electric-pump"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fuel",
+      "name": "Fuel",
+      "color": "#e3c52d",
+      "summary": "Tank at the front, lines to the engine at the rear",
+      "location": {"text": "The fuel tank sits at the front, under the battery and above the front-axle cross member. The pump is inside the tank. Fuel lines run back under the car to the fuel rails on the engine.", "source": {"kind": "manual", "pages": [2094, 2263, 2086]}},
+      "explode": [-700, 0, 950],
+      "shapes": [],
+      "assemblies": [
+        {
+          "id": "fuel.tank",
+          "name": "Fuel tank and pump",
+          "summary": "Tank at the front with the pump and level sender inside, and the filler neck",
+          "components": ["Fuel Tank", "Fuel Pump", "Fuel Gauge Sender", "Fuel Filler Cap", "Fuel Tank Vent", "Fuel Filter", "Fuel Pump Relay", "Fuel Filler Neck"],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Fuel Tank",
+              "shapes": [
+                {"id": "fuel.tank", "label": "Fuel tank", "type": "box", "center": [330, 0, 470], "size": [430, 880, 300], "where": "Under the battery carrier plate, above the front-axle cross member. It comes out downward.", "source": {"kind": "manual", "pages": [2094]}, "form": "fuel-tank"}
+              ]
+            },
+            {
+              "name": "Fuel Pump",
+              "shapes": [
+                {"id": "fuel.pump", "label": "Fuel pump and level sender", "type": "cyl", "axis": "z", "center": [330, 0, 610], "radius": 65, "length": 60, "where": "In the top of the tank, reached from above under the battery (bayonet lock).", "source": {"kind": "manual", "pages": [2086, 2894]}, "form": "tank-pump"}
+              ]
+            },
+            {
+              "name": "Fuel Filler Neck",
+              "shapes": [
+                {"id": "fuel.filler", "label": "Filler neck", "type": "tube", "radius": 28, "path": [[80, -780, 752], [155, -630, 698], [230, -470, 630], [250, -400, 585]], "where": "From the filler flap on the right front fender down to the tank.", "source": {"kind": "manual", "pages": [4450]}}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fuel.delivery",
+          "name": "Fuel lines, rails and injectors",
+          "summary": "Fuel line to the engine, the two fuel rails and six injectors",
+          "components": ["Fuel Injector", "Fuel Rail", "Fuel Pressure Regulator", "Fuel Pressure", "Fuel"],
+          "shapes": [
+            {"id": "fuel.line", "label": "Fuel line to the engine", "type": "tube", "radius": 10, "path": [[430, 110, 340], [700, 95, 195], [2250, 95, 205], [2540, 140, 430], [2700, 120, 640]], "where": "Under the floor along the centre of the car, front to rear.", "source": {"kind": "general", "note": "exact routing not confirmed"}}
+          ],
+          "parts": [
+            {
+              "name": "Fuel Rail",
+              "shapes": [
+                {"id": "fuel.rail.left", "label": "Fuel rail and injectors, bank 1", "type": "box", "center": [2790, 245, 488], "size": [430, 30, 30], "where": "On top of the left cylinder head, under the intake runners.", "source": {"kind": "general"}, "form": "fuel-rail"},
+                {"id": "fuel.rail.right", "label": "Fuel rail and injectors, bank 2", "type": "box", "center": [2790, -245, 488], "size": [430, 30, 30], "where": "On top of the right cylinder head, under the intake runners.", "source": {"kind": "general"}, "form": "fuel-rail"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fuel.evap",
+          "name": "Tank ventilation (EVAP)",
+          "summary": "Carbon canister and purge valve",
+          "components": ["Evaporative Emissions System", "Evaporative Emission Control Canister", "Canister Purge Control Valve"],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Evaporative Emission Control Canister",
+              "shapes": [
+                {"id": "fuel.canister", "label": "Carbon canister (EVAP)", "type": "box", "center": [580, -300, 650], "size": [60, 260, 120], "where": "Luggage compartment at the bulkhead, behind the lining, under the CD changer support (USA version).", "source": {"kind": "manual", "pages": [4477]}, "form": "module"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transmission",
+      "name": "Transmission & drivetrain",
+      "color": "#d86bb0",
+      "summary": "Six-speed manual transaxle ahead of the engine, rear-wheel drive",
+      "location": {"text": "The gearbox sits ahead of the engine, under the rear seats, with the final drive at the rear-axle line and the clutch between gearbox and engine. A drive shaft runs out to each rear wheel.", "source": {"kind": "manual", "pages": [1956, 4267]}},
+      "explode": [0, 0, -500],
+      "shapes": [],
+      "assemblies": [
+        {
+          "id": "transmission.gearbox",
+          "name": "Manual gearbox and final drive",
+          "summary": "Six-speed manual transaxle with the differential in the same housing",
+          "paths": [["Transmission and Drivetrain", "Manual Transmission/Transaxle"], ["Transmission and Drivetrain", "Differential Assembly"]],
+          "components": ["Fluid - M/T"],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Manual Transmission/Transaxle",
+              "shapes": [
+                {"id": "transmission.gearbox", "label": "Six-speed manual gearbox", "type": "box", "center": [1985, 0, 330], "size": [570, 320, 300], "where": "Ahead of the engine on the centre line, bolted to its flywheel end. Engine and gearbox come out together, downward.", "source": {"kind": "manual", "pages": [1956]}, "form": "gearbox"}
+              ]
+            },
+            {
+              "name": "Differential",
+              "shapes": [
+                {"id": "transmission.diff", "label": "Final drive (differential)", "type": "box", "center": [2335, 0, 332], "size": [130, 390, 300], "where": "In the gearbox housing at the rear-axle line.", "source": {"kind": "general"}, "form": "final-drive"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "transmission.clutch",
+          "name": "Clutch and flywheel",
+          "summary": "Clutch disc, pressure plate, dual-mass flywheel and the clutch hydraulics",
+          "paths": [["Transmission and Drivetrain", "Clutch"], ["Transmission and Drivetrain", "Flywheel"]],
+          "components": ["Clutch Fluid", "Clutch Switch"],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Clutch Master Cylinder",
+              "shapes": [
+                {"id": "transmission.clutchmaster", "label": "Clutch master cylinder", "type": "box", "center": [580, 470, 520], "size": [90, 50, 50], "where": "At the pedal assembly; it is removed from the driver's footwell. It shares the brake fluid reservoir.", "source": {"kind": "manual", "pages": [4324, 4197]}, "form": "hydraulic-cylinder"}
+              ]
+            },
+            {
+              "name": "Clutch Slave Cylinder",
+              "shapes": [
+                {"id": "transmission.clutchslave", "label": "Clutch slave cylinder", "type": "box", "center": [2452, 150, 530], "size": [90, 50, 50], "where": "On the gearbox bellhousing, reached from below with the rear underbody panel off. The manual does not say which side; it is drawn on the left.", "source": {"kind": "manual", "pages": [4320], "note": "side not stated"}, "form": "hydraulic-cylinder"}
+              ]
+            },
+            {
+              "name": "Clutch",
+              "shapes": [
+                {"id": "transmission.clutch", "label": "Clutch and flywheel", "type": "cyl", "axis": "x", "center": [2440, 0, 335], "radius": 185, "length": 76, "where": "In the bellhousing between the gearbox and the engine.", "source": {"kind": "manual", "pages": [4762]}, "form": "clutch"}
+              ]
+            },
+            {
+              "name": "Clutch Hydraulic System",
+              "shapes": [
+                {"id": "transmission.clutchline", "label": "Clutch hydraulic line", "type": "tube", "radius": 8, "path": [[590, 470, 495], [700, 250, 232], [2250, 250, 232], [2440, 160, 500]], "where": "From the master cylinder at the pedals back to the slave cylinder on the gearbox.", "source": {"kind": "general", "note": "exact routing not confirmed"}}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "transmission.shift",
+          "name": "Gear lever and shift cables",
+          "summary": "Gear lever in the console and the two cables to the gearbox",
+          "components": ["Shift Linkage", "Shifter M/T"],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Shifter M/T",
+              "shapes": [
+                {"id": "transmission.shifter", "label": "Gear lever", "type": "box", "center": [975, 0, 575], "size": [150, 110, 200], "where": "Centre console between the front seats.", "source": {"kind": "general"}, "form": "gear-lever"}
+              ]
+            },
+            {
+              "name": "Shift Linkage",
+              "shapes": [
+                {"id": "transmission.cables", "label": "Shift cables", "type": "tube", "radius": 12, "path": [[1005, 0, 480], [1350, 20, 440], [1700, 55, 500], [1880, 75, 520]], "where": "Shift and selector cables run from the gearshift bracket under the centre console, through the body, above the transmission support to the gearbox.", "source": {"kind": "manual", "pages": [4267], "note": "exact routing not confirmed"}}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "transmission.axles",
+          "name": "Drive shafts",
+          "summary": "One drive shaft from the final drive to each rear wheel",
+          "paths": [["Transmission and Drivetrain", "Drive Axles, Bearings and Joints"]],
+          "components": [],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Axle Shaft Assembly",
+              "shapes": [
+                {"id": "transmission.shaft.left", "label": "Drive shaft, left", "type": "cyl", "axis": "y", "center": [2350, 410, 332], "radius": 26, "length": 420, "where": "From the final drive out to the left rear wheel.", "source": {"kind": "manual", "pages": [1956]}, "form": "drive-shaft"},
+                {"id": "transmission.shaft.right", "label": "Drive shaft, right", "type": "cyl", "axis": "y", "center": [2350, -410, 332], "radius": 26, "length": 420, "where": "From the final drive out to the right rear wheel.", "source": {"kind": "manual", "pages": [1956]}, "form": "drive-shaft"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "front-suspension",
+      "name": "Front suspension & steering",
+      "color": "#5cc97f",
+      "summary": "Struts, control arms, steering rack and the front wheels",
+      "location": {"text": "At the front axle: a strut and lower control arm at each wheel on a cross member, with the steering rack across the car and the column running up to the steering wheel on the left.", "source": {"kind": "manual", "pages": [4017, 2094]}},
+      "explode": [-350, 0, -550],
+      "explodeLateral": 500,
+      "shapes": [],
+      "assemblies": [
+        {
+          "id": "front-suspension.struts",
+          "name": "Front struts and springs",
+          "summary": "MacPherson struts with PASM dampers, springs and top mounts",
+          "components": ["Suspension Strut / Shock Absorber", "Suspension Spring ( Coil / Leaf )", "Strut Mount", "Coil Spring Insulator", "Suspension Strut / Shock Absorber, Plate", "Suspension Strut / Shock Absorber, Stopper"],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Suspension Strut / Shock Absorber",
+              "shapes": [
+                {"id": "front-suspension.strut.left", "label": "Front strut, left (PASM damper)", "type": "cyl", "axis": "z", "center": [15, 610, 545], "radius": 60, "length": 410, "where": "Above the left front wheel hub, up into the luggage compartment strut tower.", "source": {"kind": "general"}, "form": "strut"},
+                {"id": "front-suspension.strut.right", "label": "Front strut, right (PASM damper)", "type": "cyl", "axis": "z", "center": [15, -610, 545], "radius": 60, "length": 410, "where": "Above the right front wheel hub, up into the luggage compartment strut tower.", "source": {"kind": "general"}, "form": "strut"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "front-suspension.arms",
+          "name": "Front control arms, cross member and anti-roll bar",
+          "summary": "Lower arms, wheel carriers, the front-axle cross member and the anti-roll bar",
+          "components": ["Control Arm", "Front Cross-Member", "Front Steering Knuckle", "Stabilizer Bar", "Stabilizer Bar Bracket", "Stabilizer Bushing", "Stabilizer Link", "Lateral Stabilizer Rod", "Torque Rod", "Ball Joint", "Spindle", "Dust Shield", "Subframe"],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Control Arm",
+              "shapes": [
+                {"id": "front-suspension.arm.left", "label": "Control arms, front left", "type": "box", "center": [0, 520, 240], "size": [330, 300, 50], "where": "Low down between the cross member and the left wheel carrier.", "source": {"kind": "general"}, "form": "control-arm"},
+                {"id": "front-suspension.arm.right", "label": "Control arms, front right", "type": "box", "center": [0, -520, 240], "size": [330, 300, 50], "where": "Low down between the cross member and the right wheel carrier.", "source": {"kind": "general"}, "form": "control-arm"}
+              ]
+            },
+            {
+              "name": "Front Cross-Member",
+              "shapes": [
+                {"id": "front-suspension.crossmember", "label": "Front axle cross member", "type": "box", "center": [20, 0, 222], "size": [380, 730, 56], "where": "Across the car under the front axle line.", "source": {"kind": "manual", "pages": [2094]}, "form": "subframe"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "front-suspension.hubs",
+          "name": "Front hubs, wheels and tyres",
+          "summary": "Wheel bearings and hubs, wheels, tyres and wheel bolts",
+          "components": ["Wheel Bearing", "Wheel Bearing, Bearing Retainer", "Wheel Bearing, Cover", "Wheel Hub", "Wheels", "Tires", "Wheel Stud / Lug Nut", "Wheels and Tires", "Axle Nut", "Tire Monitoring System", "Tire Pressure Module", "Tire Pressure Monitor Antenna", "Tire Pressure Sensor"],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Wheel Hub",
+              "shapes": [
+                {"id": "front-suspension.hub.left", "label": "Wheel carrier and hub, front left", "type": "cyl", "axis": "y", "center": [0, 640, 327], "radius": 85, "length": 110, "where": "Inside the left front wheel.", "source": {"kind": "general"}, "form": "hub"},
+                {"id": "front-suspension.hub.right", "label": "Wheel carrier and hub, front right", "type": "cyl", "axis": "y", "center": [0, -640, 327], "radius": 85, "length": 110, "where": "Inside the right front wheel.", "source": {"kind": "general"}, "form": "hub"}
+              ]
+            },
+            {
+              "name": "Wheels",
+              "shapes": [
+                {"id": "front-suspension.wheel.left", "label": "Front wheel, left", "type": "wheel", "center": [0, 743, 327], "radius": 327, "length": 245, "where": "Left front corner.", "source": {"kind": "general"}},
+                {"id": "front-suspension.wheel.right", "label": "Front wheel, right", "type": "wheel", "center": [0, -743, 327], "radius": 327, "length": 245, "where": "Right front corner.", "source": {"kind": "general"}}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "front-suspension.steering",
+          "name": "Steering",
+          "summary": "Rack, column and wheel, plus the hydraulic power steering whose pump is on the engine",
+          "paths": [["Steering and Suspension", "Steering"]],
+          "components": ["Power Steering Fluid", "Power Steering Line/Hose", "Steering Angle Sensor", "Steering Mounted Controls Assembly", "Steering Mounted Controls Communication Module"],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Steering Gear",
+              "shapes": [
+                {"id": "front-suspension.rack", "label": "Steering rack", "type": "cyl", "axis": "y", "center": [140, 0, 285], "radius": 28, "length": 1080, "where": "Bolted to the front-axle cross member, across the car. It is withdrawn to the left.", "source": {"kind": "manual", "pages": [4017], "note": "fore-aft position relative to the axle line not confirmed"}, "form": "rack"}
+              ]
+            },
+            {
+              "name": "Steering Column",
+              "shapes": [
+                {"id": "front-suspension.column", "label": "Steering column", "type": "tube", "radius": 18, "path": [[150, 300, 300], [480, 330, 577], [700, 342, 657], [932, 345, 741]], "where": "From the rack up through the bulkhead to the steering wheel, left side.", "source": {"kind": "general"}}
+              ]
+            },
+            {
+              "name": "Steering Wheel",
+              "shapes": [
+                {"id": "front-suspension.steeringwheel", "label": "Steering wheel", "type": "box", "center": [955, 345, 750], "where": "Left side of the cabin.", "source": {"kind": "general", "note": "position matched to the interior of the 997.2 model"}, "form": "steering-wheel", "size": [90, 380, 380], "rot": [0, 0, 20]}
+              ]
+            },
+            {
+              "name": "Power Steering Pump",
+              "shapes": [
+                {"id": "front-suspension.pspump", "label": "Power steering pump", "type": "cyl", "axis": "x", "center": [3128, 20, 540], "radius": 60, "length": 40, "where": "On the engine at the rear of the car: belt end, top centre, between the generator and the A/C compressor.", "source": {"kind": "manual", "pages": [4728]}, "form": "pulley-unit"}
+              ]
+            },
+            {
+              "name": "Power Steering Fluid Reservoir",
+              "shapes": [
+                {"id": "front-suspension.psreservoir", "label": "Power steering fluid reservoir", "type": "cyl", "axis": "z", "center": [2990, -200, 680], "radius": 40, "length": 110, "where": "Engine compartment, plugged into the pump and fixed to the intake manifold on the right (cylinder 4–6) side.", "source": {"kind": "manual", "pages": [2348, 4036, 3180], "note": "side taken from a service bulletin"}, "form": "canister"}
+              ]
+            },
+            {
+              "name": "Power Steering Line/Hose",
+              "shapes": [
+                {"id": "front-suspension.pslines", "label": "Power steering lines", "type": "tube", "radius": 9, "path": [[3100, -60, 520], [2500, -330, 250], [300, -330, 182], [150, -150, 272]], "where": "Pressure and return lines run the length of the car from the pump to the rack. They join at a plug-in coupling in the rear sill area.", "source": {"kind": "manual", "pages": [4034], "note": "which sill and the exact routing not confirmed"}}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "front-suspension.pasm",
+          "name": "PASM (adaptive damping)",
+          "summary": "Control unit, body acceleration sensors and the damper valves",
+          "components": ["Suspension Control ( Automatic - Electronic )", "Suspension Control Module", "Ride Height Sensor"],
+          "shapes": [
+            {"id": "front-suspension.pasmsensor", "label": "PASM acceleration sensor, front right", "type": "box", "center": [15, -610, 775], "size": [50, 50, 40], "where": "At the right front spring-strut mount, under its covers.", "source": {"kind": "manual", "pages": [4002]}, "form": "sensor"}
+          ],
+          "parts": [
+            {
+              "name": "Suspension Control Module",
+              "shapes": [
+                {"id": "front-suspension.pasmecu", "label": "PASM control unit", "type": "box", "center": [760, -720, 300], "size": [140, 40, 110], "where": "Passenger footwell, right side, behind a cover under the carpet. The component table on p. 2894 lists the left A-pillar instead; the two disagree.", "source": {"kind": "manual", "pages": [5067], "note": "conflicts with p. 2894"}, "form": "module"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rear-suspension",
+      "name": "Rear suspension",
+      "color": "#27b3a7",
+      "summary": "Multi-link rear axle, struts and the rear wheels",
+      "location": {"text": "At the rear axle, either side of the gearbox: a spring strut and a set of control arms at each wheel.", "source": {"kind": "general"}},
+      "explode": [350, 0, -550],
+      "explodeLateral": 500,
+      "shapes": [],
+      "assemblies": [
+        {
+          "id": "rear-suspension.struts",
+          "name": "Rear struts and springs",
+          "summary": "Spring struts with PASM dampers",
+          "components": ["Suspension Strut / Shock Absorber", "Suspension Spring ( Coil / Leaf )", "Strut Mount", "Coil Spring Insulator", "Suspension Strut / Shock Absorber, Plate", "Suspension Strut / Shock Absorber, Stopper"],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Suspension Strut / Shock Absorber",
+              "shapes": [
+                {"id": "rear-suspension.strut.left", "label": "Rear strut, left (PASM damper)", "type": "cyl", "axis": "z", "center": [2395, 560, 600], "radius": 60, "length": 480, "where": "Above the left rear wheel carrier, top mount under the rear side panel.", "source": {"kind": "general"}, "form": "strut"},
+                {"id": "rear-suspension.strut.right", "label": "Rear strut, right (PASM damper)", "type": "cyl", "axis": "z", "center": [2395, -560, 600], "radius": 60, "length": 480, "where": "Above the right rear wheel carrier, top mount under the rear side panel.", "source": {"kind": "general"}, "form": "strut"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rear-suspension.arms",
+          "name": "Rear control arms and anti-roll bar",
+          "summary": "Multi-link arms, wheel carriers, the rear cross member and the anti-roll bar",
+          "components": ["Control Arm", "Rear Cross-Member", "Rear Knuckle", "Stabilizer Bar", "Stabilizer Bar Bracket", "Stabilizer Bushing", "Stabilizer Link", "Lateral Stabilizer Rod", "Torque Rod", "Ball Joint", "Spindle", "Dust Shield", "Subframe"],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Control Arm",
+              "shapes": [
+                {"id": "rear-suspension.arms.left", "label": "Control arms, rear left", "type": "box", "center": [2350, 505, 245], "size": [420, 250, 56], "where": "Low down between the rear axle carrier and the left wheel carrier.", "source": {"kind": "general"}, "form": "control-arm"},
+                {"id": "rear-suspension.arms.right", "label": "Control arms, rear right", "type": "box", "center": [2350, -505, 245], "size": [420, 250, 56], "where": "Low down between the rear axle carrier and the right wheel carrier.", "source": {"kind": "general"}, "form": "control-arm"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rear-suspension.hubs",
+          "name": "Rear hubs, wheels and tyres",
+          "summary": "Wheel bearings and hubs, wheels, tyres and wheel bolts",
+          "components": ["Wheel Bearing", "Wheel Bearing, Bearing Retainer", "Wheel Bearing, Cover", "Wheel Hub", "Wheels", "Tires", "Wheel Stud / Lug Nut", "Wheels and Tires", "Axle Nut", "Tire Monitoring System", "Tire Pressure Module", "Tire Pressure Monitor Antenna", "Tire Pressure Sensor"],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Wheel Hub",
+              "shapes": [
+                {"id": "rear-suspension.hub.left", "label": "Wheel carrier and hub, rear left", "type": "cyl", "axis": "y", "center": [2350, 665, 332], "radius": 88, "length": 70, "where": "Inside the left rear wheel.", "source": {"kind": "general"}, "form": "hub"},
+                {"id": "rear-suspension.hub.right", "label": "Wheel carrier and hub, rear right", "type": "cyl", "axis": "y", "center": [2350, -665, 332], "radius": 88, "length": 70, "where": "Inside the right rear wheel.", "source": {"kind": "general"}, "form": "hub"}
+              ]
+            },
+            {
+              "name": "Wheels",
+              "shapes": [
+                {"id": "rear-suspension.wheel.left", "label": "Rear wheel, left", "type": "wheel", "center": [2350, 758, 332], "radius": 332, "length": 295, "where": "Left rear corner.", "source": {"kind": "general"}},
+                {"id": "rear-suspension.wheel.right", "label": "Rear wheel, right", "type": "wheel", "center": [2350, -758, 332], "radius": 332, "length": 295, "where": "Right rear corner.", "source": {"kind": "general"}}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rear-suspension.pasm",
+          "name": "PASM (adaptive damping)",
+          "summary": "Body acceleration sensor and the damper valves at the rear",
+          "components": ["Suspension Control ( Automatic - Electronic )", "Suspension Control Module", "Ride Height Sensor"],
+          "shapes": [
+            {"id": "rear-suspension.pasmsensor", "label": "PASM acceleration sensor, rear left", "type": "box", "center": [2395, 560, 880], "size": [50, 50, 40], "where": "By the left rear spring strut, behind the rear wall trim.", "source": {"kind": "manual", "pages": [4002]}, "form": "sensor"}
+          ],
+          "parts": []
+        }
+      ]
+    },
+    {
+      "id": "brakes",
+      "name": "Brakes",
+      "color": "#e04a4a",
+      "summary": "Four discs and calipers, booster and hydraulics at the front",
+      "location": {"text": "A disc and caliper inside each wheel. The booster, master cylinder, fluid reservoir and the PSM hydraulic unit are under the luggage compartment cover at the bulkhead, on the left; brake lines run under the car to the rear axle.", "source": {"kind": "manual", "pages": [4197, 4204]}},
+      "explode": [0, 0, -1150],
+      "explodeLateral": 800,
+      "shapes": [],
+      "assemblies": [
+        {
+          "id": "brakes.discs",
+          "name": "Discs, pads and calipers",
+          "summary": "A disc, pads and a caliper at each wheel",
+          "paths": [["Brakes and Traction Control", "Disc Brake System"]],
+          "components": ["Brake Caliper", "Brake Pad Wear Sensor", "Disc Brake Dust / Mud Shield"],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Brake Rotor/Disc",
+              "shapes": [
+                {"id": "brakes.disc.fl", "label": "Brake disc, front left", "type": "cyl", "axis": "y", "center": [0, 690, 327], "radius": 165, "length": 34, "where": "Inside the left front wheel.", "source": {"kind": "general"}, "form": "brake-disc"},
+                {"id": "brakes.disc.fr", "label": "Brake disc, front right", "type": "cyl", "axis": "y", "center": [0, -690, 327], "radius": 165, "length": 34, "where": "Inside the right front wheel.", "source": {"kind": "general"}, "form": "brake-disc"},
+                {"id": "brakes.disc.rl", "label": "Brake disc, rear left", "type": "cyl", "axis": "y", "center": [2350, 690, 332], "radius": 165, "length": 28, "where": "Inside the left rear wheel. The parking brake shoes work inside its hub.", "source": {"kind": "general"}, "form": "brake-disc"},
+                {"id": "brakes.disc.rr", "label": "Brake disc, rear right", "type": "cyl", "axis": "y", "center": [2350, -690, 332], "radius": 165, "length": 28, "where": "Inside the right rear wheel. The parking brake shoes work inside its hub.", "source": {"kind": "general"}, "form": "brake-disc"}
+              ]
+            },
+            {
+              "name": "Brake Caliper",
+              "shapes": [
+                {"id": "brakes.caliper.fl", "label": "Caliper, front left", "type": "box", "center": [135, 690, 327], "size": [80, 120, 200], "where": "On the rear edge of the left front disc.", "source": {"kind": "general", "note": "which edge of the disc not confirmed"}, "form": "caliper"},
+                {"id": "brakes.caliper.fr", "label": "Caliper, front right", "type": "box", "center": [135, -690, 327], "size": [80, 120, 200], "where": "On the rear edge of the right front disc.", "source": {"kind": "general", "note": "which edge of the disc not confirmed"}, "form": "caliper"},
+                {"id": "brakes.caliper.rl", "label": "Caliper, rear left", "type": "box", "center": [2215, 690, 332], "size": [80, 110, 180], "where": "On the front edge of the left rear disc.", "source": {"kind": "general", "note": "which edge of the disc not confirmed"}, "form": "caliper"},
+                {"id": "brakes.caliper.rr", "label": "Caliper, rear right", "type": "box", "center": [2215, -690, 332], "size": [80, 110, 180], "where": "On the front edge of the right rear disc.", "source": {"kind": "general", "note": "which edge of the disc not confirmed"}, "form": "caliper"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "brakes.hydraulics",
+          "name": "Booster, master cylinder and lines",
+          "summary": "Vacuum booster, master cylinder with reservoir, brake lines, fluid and bleeding",
+          "paths": [["Brakes and Traction Control", "Hydraulic System"], ["Brakes and Traction Control", "Power Brake Assist"], ["Brakes and Traction Control", "Brake Pedal Assy"]],
+          "components": ["Brake Bleeding", "Brake Fluid", "Brake Fluid Reservoir", "Brake Master Cylinder", "Brake Hose/Line"],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Vacuum Brake Booster",
+              "shapes": [
+                {"id": "brakes.booster", "label": "Brake booster, master cylinder and reservoir", "type": "cyl", "axis": "x", "center": [520, 330, 715], "radius": 120, "length": 170, "where": "Under the luggage compartment cover at the bulkhead, left side (driver side). The reservoir on the master cylinder also feeds the clutch.", "source": {"kind": "manual", "pages": [4197, 2894]}, "form": "brake-booster"}
+              ]
+            },
+            {
+              "name": "Brake Hose/Line",
+              "shapes": [
+                {"id": "brakes.lines", "label": "Brake lines to the rear", "type": "tube", "radius": 8, "path": [[470, 250, 620], [660, 150, 240], [2250, 150, 225], [2330, 420, 300]], "where": "From the hydraulic unit under the floor to the rear axle.", "source": {"kind": "general", "note": "exact routing not confirmed"}}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "brakes.psm",
+          "name": "ABS and PSM",
+          "summary": "Hydraulic unit with control unit, wheel speed sensors and the yaw sensor",
+          "paths": [["Brakes and Traction Control", "Antilock Brakes / Traction Control Systems"]],
+          "components": ["Hydraulic Control Assembly - Antilock Brakes", "Wheel Speed Sensor", "Lateral Accelerometer", "Electronic Brake Control Module", "Traction Control Switch"],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Hydraulic Control Assembly - Antilock Brakes",
+              "shapes": [
+                {"id": "brakes.psm", "label": "PSM/ABS hydraulic unit", "type": "box", "center": [330, 430, 700], "size": [130, 110, 130], "where": "Luggage compartment, left, beside the brake master cylinder. The PSM control unit is on it.", "source": {"kind": "manual", "pages": [4204, 2894]}, "form": "hydraulic-unit"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "brakes.parking",
+          "name": "Parking brake",
+          "summary": "Lever, cables and the shoes inside the rear disc hubs",
+          "paths": [["Brakes and Traction Control", "Parking Brake System"]],
+          "components": ["Parking Brake Warning Switch"],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Parking Brake Lever",
+              "shapes": [
+                {"id": "brakes.handbrake", "label": "Parking brake lever", "type": "box", "center": [1265, 60, 505], "size": [300, 40, 60], "where": "Centre console, beside the driver's seat.", "source": {"kind": "general"}, "form": "handbrake"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "electrical",
+      "name": "Electrical",
+      "color": "#6b7280",
+      "summary": "Battery, fuses and relays, control units, lighting and audio",
+      "location": {"text": "Spread through the car. The battery is at the front under the cowl cover; the main fuse box is in the driver's footwell; control units sit in the luggage compartment, the footwells and on the roll-over frame behind the rear seats; the generator and starter are on the engine at the rear.", "source": {"kind": "manual", "pages": [2263, 4238, 2894]}},
+      "explode": [0, 1900, 400],
+      "shapes": [],
+      "assemblies": [
+        {
+          "id": "electrical.battery",
+          "name": "Battery and charging",
+          "summary": "Battery at the front, generator on the engine",
+          "paths": [["Starting and Charging", "Battery"], ["Starting and Charging", "Charging System"]],
+          "components": ["Jump Starting"],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Battery",
+              "shapes": [
+                {"id": "electrical.battery", "label": "Battery", "type": "box", "center": [470, -60, 800], "size": [190, 300, 190], "where": "Front, in the cowl area under the plastic cover, just right of centre. The fuel tank is directly below it.", "source": {"kind": "manual", "pages": [2263, 2894]}, "form": "battery"}
+              ]
+            },
+            {
+              "name": "Alternator",
+              "shapes": [
+                {"id": "electrical.generator", "label": "Generator (alternator)", "type": "cyl", "axis": "x", "center": [3128, 200, 520], "radius": 62, "length": 40, "where": "On the engine, left (cylinder 1–3) side, top left of the belt drive.", "source": {"kind": "manual", "pages": [2894, 4728, 4415]}, "form": "pulley-unit"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "electrical.starting",
+          "name": "Starter and ignition switch",
+          "summary": "Starter motor and the ignition lock",
+          "paths": [["Starting and Charging", "Starting System"]],
+          "components": ["Ignition Switch", "Ignition Switch Lock Cylinder", "Start / Stop Switch"],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Starter Motor",
+              "shapes": [
+                {"id": "electrical.starter", "label": "Starter", "type": "cyl", "axis": "x", "center": [2440, -100, 565], "radius": 42, "length": 150, "where": "On the engine at the gearbox end.", "source": {"kind": "manual", "pages": [2894], "note": "table says 'on engine'; exact position not confirmed"}, "form": "starter"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "electrical.power",
+          "name": "Fuses, relays and wiring",
+          "summary": "Fuse box, the two relay carriers, power distribution and harnesses",
+          "paths": [["Power and Ground Distribution"], ["Starting and Charging", "Power and Ground Distribution"]],
+          "components": ["Fuses and Circuit Breakers"],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Fuse Block",
+              "shapes": [
+                {"id": "electrical.fusebox", "label": "Main fuse box", "type": "box", "center": [735, 780, 480], "size": [130, 50, 200], "where": "Driver's footwell, left, at the A-pillar behind the side trim.", "source": {"kind": "manual", "pages": [4238, 4102]}, "form": "fuse-board"}
+              ]
+            },
+            {
+              "name": "Relay Box",
+              "shapes": [
+                {"id": "electrical.relay1", "label": "Relay carrier 1", "type": "box", "center": [690, 610, 700], "size": [70, 200, 110], "where": "Left, above the clutch pedal, on the device support with the vehicle electrical system control unit.", "source": {"kind": "manual", "pages": [4313, 4084]}, "form": "relay-board"},
+                {"id": "electrical.relay2", "label": "Relay carrier 2 (rear)", "type": "box", "center": [2215, 70, 905], "size": [60, 160, 110], "where": "Behind the rear seats, in a frame on the roll-over protection frame (Cabriolet).", "source": {"kind": "manual", "pages": [4086, 4084], "note": "position on the frame estimated"}, "form": "relay-board"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "electrical.control",
+          "name": "Control units and data bus",
+          "summary": "Engine control unit, front and rear body control units and the CAN bus",
+          "components": ["Engine Control Module", "Information Bus", "Central Control Module", "General Module", "Body Control Systems", "PROM - Programmable Read Only Memory", "Relays and Modules - Computers and Control Systems"],
+          "shapes": [
+            {"id": "electrical.frontbcm", "label": "Front control unit", "type": "box", "center": [330, -430, 700], "size": [130, 60, 150], "where": "Luggage compartment, right, behind the lining.", "source": {"kind": "manual", "pages": [5088, 2894]}, "form": "module"},
+            {"id": "electrical.rearbcm", "label": "Rear control unit", "type": "box", "center": [1230, 365, 250], "size": [200, 200, 40], "where": "Under the left seat.", "source": {"kind": "manual", "pages": [2894]}, "form": "module"}
+          ],
+          "parts": [
+            {
+              "name": "Engine Control Module",
+              "shapes": [
+                {"id": "electrical.dme", "label": "DME engine control unit", "type": "box", "center": [2215, 70, 730], "size": [60, 160, 150], "where": "On the roll-over protection frame behind the rear seats, next to the convertible-top control unit and the rear relay carrier (Cabriolet). The table on p. 2894 says 'engine compartment front left'; the Cabriolet procedure is followed here.", "source": {"kind": "manual", "pages": [3570, 5077], "note": "position on the frame estimated; conflicts with p. 2894"}, "form": "module"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "electrical.lighting",
+          "name": "Lighting and horns",
+          "summary": "Headlights, tail lights, interior lights, switches and horns",
+          "paths": [["Lighting and Horns"]],
+          "components": [],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Headlamp",
+              "shapes": [
+                {"id": "electrical.headlight.left", "label": "Headlight, left", "type": "box", "center": [-535, 648, 615], "size": [330, 230, 160], "where": "Left front fender, under the headlight glass, which slopes down toward the front.", "source": {"kind": "general", "note": "outline and slope taken from the 997.2 model's headlight glass"}, "rot": [0, 0, 38], "form": "headlight"},
+                {"id": "electrical.headlight.right", "label": "Headlight, right", "type": "box", "center": [-535, -648, 615], "size": [330, 230, 160], "where": "Right front fender, under the headlight glass, which slopes down toward the front.", "source": {"kind": "general", "note": "outline and slope taken from the 997.2 model's headlight glass"}, "rot": [0, 0, 38], "form": "headlight"}
+              ]
+            },
+            {
+              "name": "Tail Lamp",
+              "shapes": [
+                {"id": "electrical.taillight.left", "label": "Tail light, left", "type": "box", "center": [3045, 618, 728], "size": [490, 355, 135], "where": "Left rear corner, wrapping round the side.", "source": {"kind": "general", "note": "outline and surface taken from the 997.2 model's tail light"}, "form": "taillight"},
+                {"id": "electrical.taillight.right", "label": "Tail light, right", "type": "box", "center": [3045, -618, 728], "size": [490, 355, 135], "where": "Right rear corner, wrapping round the side.", "source": {"kind": "general", "note": "outline and surface taken from the 997.2 model's tail light"}, "form": "taillight"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "electrical.audio",
+          "name": "Audio and antennas",
+          "summary": "Radio, Bose amplifier and speakers, CD changer and antennas",
+          "paths": [["Accessories and Optional Equipment", "Radio, Stereo, and Compact Disc"], ["Accessories and Optional Equipment", "Antenna"], ["Accessories and Optional Equipment", "Entertainment Systems"]],
+          "components": [],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Amplifier",
+              "shapes": [
+                {"id": "electrical.boseamp", "label": "Bose amplifier", "type": "box", "center": [300, 120, 705], "size": [60, 250, 110], "where": "Front luggage compartment, behind the panel for the warning triangle and tyre air bottle. Option 680.", "source": {"kind": "manual", "pages": [3774, 2894], "note": "position within the compartment estimated"}, "form": "module"}
+              ]
+            },
+            {
+              "name": "CD Changer",
+              "shapes": [
+                {"id": "electrical.cdchanger", "label": "CD changer (6-disc)", "type": "box", "center": [560, -330, 790], "size": [110, 230, 90], "where": "Luggage compartment, rear right corner at the bulkhead, on a support behind the lining (US version). Option 692.", "source": {"kind": "manual", "pages": [4477, 2537]}, "form": "sensor"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "electrical.security",
+          "name": "Alarm and immobiliser",
+          "summary": "Alarm control unit, siren, tilt sensor and the remote key",
+          "paths": [["Accessories and Optional Equipment", "Antitheft and Alarm Systems"]],
+          "components": ["Alarm Horn", "Alarm Module", "Alarm Module, Sensor", "Alarm System Transmitter"],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Alarm Horn",
+              "location": {"text": "Left of the battery.", "source": {"kind": "manual", "pages": [2894]}},
+              "shapes": [
+                {"id": "electrical.alarm.siren", "label": "Alarm siren", "type": "box", "center": [470, 165, 800], "size": [90, 80, 100], "form": "module", "where": "Front luggage compartment, left of the battery.", "source": {"kind": "manual", "pages": [2894]}}
+              ]
+            },
+            {
+              "name": "Alarm Module, Sensor",
+              "location": {"text": "Under the centre console, at the rear.", "source": {"kind": "manual", "pages": [2894]}},
+              "shapes": [
+                {"id": "electrical.alarm.tilt", "label": "Alarm tilt sensor", "type": "box", "center": [1560, 0, 310], "size": [60, 60, 35], "form": "sensor", "where": "Under the centre console, at the rear.", "source": {"kind": "manual", "pages": [2894]}}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hvac",
+      "name": "HVAC",
+      "color": "#6fdde6",
+      "summary": "Heater and A/C unit at the front bulkhead, condensers at the radiators, compressor on the engine",
+      "location": {"text": "The heater and air-conditioning unit sits behind the dashboard at the firewall, toward the passenger side. A condenser sits in front of each front radiator and the compressor is on the engine, so refrigerant lines run the length of the car.", "source": {"kind": "manual", "pages": [3900, 3922, 2894]}},
+      "explode": [0, -1900, 400],
+      "shapes": [],
+      "assemblies": [
+        {
+          "id": "hvac.unit",
+          "name": "Heater and A/C unit",
+          "summary": "Blower, evaporator, heater core, flaps, ducts and the cabin filter",
+          "components": ["Housing Assembly HVAC", "Blower Motor", "Blower Motor Resistor", "Evaporator Core", "Heater Core", "Expansion Valve", "Air Door", "Air Duct", "Air Register", "Cabin Air Filter / Purifier", "Cabin Ventilation Grille", "Heater Hose"],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Housing Assembly HVAC",
+              "shapes": [
+                {"id": "hvac.unit", "label": "Heater and A/C unit", "type": "box", "center": [690, -90, 655], "size": [170, 460, 190], "where": "Behind the dashboard at the firewall, fixed toward the right (passenger) side. The dashboard and battery come out to remove it.", "source": {"kind": "manual", "pages": [3900]}, "form": "hvac-box"}
+              ]
+            },
+            {
+              "name": "Cabin Air Filter / Purifier",
+              "shapes": [
+                {"id": "hvac.filter", "label": "Cabin particle filter", "type": "box", "center": [280, -400, 790], "size": [120, 240, 40], "where": "Under the cover at the right of the plenum chamber, at the base of the windshield.", "source": {"kind": "manual", "pages": [3928]}, "form": "filter-panel"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hvac.refrigerant",
+          "name": "Compressor, condensers and refrigerant lines",
+          "summary": "Compressor on the engine, a condenser at each radiator, the drier and the long lines between",
+          "components": ["Compressor HVAC", "Compressor Clutch Relay", "Condenser HVAC", "Receiver Dryer", "Hose/Line HVAC", "Refrigerant", "Refrigerant Oil", "Coupler HVAC", "Refrigerant Pressure Sensor / Switch", "Refrigerant Temperature Sensor"],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Compressor HVAC",
+              "shapes": [
+                {"id": "hvac.compressor", "label": "A/C compressor", "type": "cyl", "axis": "x", "center": [3128, -200, 520], "radius": 62, "length": 40, "where": "On the engine, right (cylinder 4–6) side, top right of the belt drive.", "source": {"kind": "manual", "pages": [2894, 4728]}, "form": "pulley-unit"}
+              ]
+            },
+            {
+              "name": "Condenser HVAC",
+              "shapes": [
+                {"id": "hvac.condenser.left", "label": "A/C condenser, left", "type": "box", "center": [-735, 590, 370], "size": [28, 340, 330], "rot": [0, 25, 0], "where": "In front of the left radiator, clipped to it.", "source": {"kind": "manual", "pages": [4630, 3922]}, "form": "heat-exchanger"},
+                {"id": "hvac.condenser.right", "label": "A/C condenser, right", "type": "box", "center": [-735, -590, 370], "size": [28, 340, 330], "rot": [0, -25, 0], "where": "In front of the right radiator, clipped to it.", "source": {"kind": "manual", "pages": [4630, 3922]}, "form": "heat-exchanger"}
+              ]
+            },
+            {
+              "name": "Receiver Dryer",
+              "shapes": [
+                {"id": "hvac.drier", "label": "Receiver-drier", "type": "box", "center": [280, 520, 740], "size": [70, 70, 160], "where": "Under the left plenum chamber cover.", "source": {"kind": "manual", "pages": [3898]}, "form": "canister"}
+              ]
+            },
+            {
+              "name": "Hose/Line HVAC",
+              "shapes": [
+                {"id": "hvac.lines", "label": "Refrigerant lines", "type": "tube", "radius": 10, "path": [[-640, -475, 420], [-200, -400, 260], [300, -270, 185], [2300, -270, 195], [2900, -230, 430], [3100, -200, 500]], "where": "Between the front of the car and the compressor on the engine.", "source": {"kind": "general", "note": "exact routing not confirmed"}}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hvac.controls",
+          "name": "Climate controls and sensors",
+          "summary": "Control panel and the temperature and sun sensors",
+          "components": ["Control Assembly", "Control Module HVAC", "Ambient Temperature Sensor / Switch HVAC", "Cabin Temperature Sensor / Switch", "Solar Sensor", "Blower Motor Switch"],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Control Assembly",
+              "shapes": [
+                {"id": "hvac.panel", "label": "Climate control panel", "type": "box", "center": [770, 0, 625], "size": [50, 210, 80], "where": "Centre of the dashboard.", "source": {"kind": "general"}, "form": "control-panel"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "body",
+      "name": "Body & convertible top",
+      "color": "#c3c8ce",
+      "summary": "Shell, lids, doors, wipers and the electro-hydraulic soft top",
+      "location": {"text": "The body shell itself, plus the soft top, which folds into a compartment behind the rear seats. Its hydraulic pump and control unit are on the roll-over frame there, with a hydraulic cylinder at each side.", "source": {"kind": "manual", "pages": [3543, 3555, 3570]}},
+      "explode": [0, 0, 1600],
+      "shapes": [],
+      "assemblies": [
+        {
+          "id": "body.top",
+          "name": "Convertible top",
+          "summary": "Soft top, its hydraulics, latch, control unit and switches",
+          "paths": [["Body and Frame", "Roof and Associated Components"]],
+          "components": ["Convertible Top Switch", "Convertible Top Position Sensor / Switch", "Convertible Top Latch Position Switch / Sensor", "Convertible Top Control Module", "Convertible Top Weatherstrip"],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Convertible Top",
+              "shapes": [
+                {"id": "body.top.stowed", "label": "Soft top (folded)", "type": "box", "center": [2390, 0, 965], "size": [330, 1150, 110], "where": "In the top compartment behind the rear seats, ahead of the engine lid.", "source": {"kind": "general"}, "form": "folded-top"}
+              ]
+            },
+            {
+              "name": "Convertible Top Control Module",
+              "shapes": [
+                {"id": "body.top.ecu", "label": "Convertible-top control unit", "type": "box", "center": [2215, -95, 730], "size": [60, 150, 150], "where": "Centre of the roll-over protection frame, behind the rear seats.", "source": {"kind": "manual", "pages": [3570, 2894], "note": "position on the frame estimated"}, "form": "module"}
+              ]
+            },
+            {
+              "name": "Convertible Top Pump",
+              "shapes": [
+                {"id": "body.top.pump", "label": "Soft-top hydraulic pump", "type": "box", "center": [2215, -95, 905], "size": [60, 150, 110], "where": "On a support on the roll-over protection frame, under the top-compartment trim.", "source": {"kind": "manual", "pages": [3543], "note": "position on the frame estimated"}, "form": "electric-pump"}
+              ]
+            },
+            {
+              "name": "Convertible Top Hydraulic Cylinder",
+              "shapes": [
+                {"id": "body.top.cyl.left", "label": "Soft-top hydraulic cylinder, left", "type": "cyl", "axis": "z", "center": [2190, 620, 900], "radius": 22, "length": 260, "where": "At the left convertible-top support beside the water drip pan, behind the rear side trim.", "source": {"kind": "manual", "pages": [3555, 2680]}, "form": "ram"},
+                {"id": "body.top.cyl.right", "label": "Soft-top hydraulic cylinder, right", "type": "cyl", "axis": "z", "center": [2190, -620, 900], "radius": 22, "length": 260, "where": "At the right convertible-top support beside the water drip pan, behind the rear side trim.", "source": {"kind": "manual", "pages": [3555, 2680]}, "form": "ram"}
+              ]
+            },
+            {
+              "name": "Convertible Top Latch",
+              "shapes": [
+                {"id": "body.top.latch", "label": "Soft-top latch", "type": "box", "center": [1095, 0, 1200], "size": [60, 300, 40], "where": "Centre of the windshield frame header.", "source": {"kind": "general"}, "form": "top-latch"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body.doors",
+          "name": "Doors, lids, locks and mirrors",
+          "summary": "Doors, front lid and engine lid, central locking and door mirrors",
+          "paths": [["Body and Frame", "Doors, Hood and Trunk"], ["Body and Frame", "Locks"], ["Body and Frame", "Mirrors"]],
+          "components": ["Keyless Entry Module", "Keyless Entry Receiver", "Keyless Entry Transmitter", "Keyless Entry Transmitter Battery", "Power Door Lock Switch", "Power Mirror Switch"],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Front Door",
+              "shapes": [
+                {"id": "body.door.left", "label": "Door, left (driver)", "type": "box", "form": "door", "center": [1090, 834, 540], "size": [1200, 24, 600], "where": "Left side. Window regulator, lock and speakers are inside.", "source": {"kind": "general", "note": "outline and side curve taken from the 997.2 model's door gaps and body side"}},
+                {"id": "body.door.right", "label": "Door, right (passenger)", "type": "box", "form": "door", "center": [1090, -834, 540], "size": [1200, 24, 600], "where": "Right side. Window regulator, lock and speakers are inside.", "source": {"kind": "general", "note": "outline and side curve taken from the 997.2 model's door gaps and body side"}}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body.glass",
+          "name": "Windows and glass",
+          "summary": "Window regulators and motors, windshield and heated rear glass",
+          "paths": [["Windows and Glass"]],
+          "components": ["Front Door Window Regulator", "Front Door Window Motor", "Front Door Window Motor, Window Motor", "Quarter Window Regulator", "Power Window Switch", "Rear Defogger Switch"],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Front Door Window Regulator",
+              "shapes": [
+                {"id": "body.window.regulator.left", "label": "Door window regulator, left", "type": "box", "center": [1150, 805, 590], "size": [520, 25, 360], "form": "window-regulator", "where": "Inside the left door, between the door skin and the trim panel.", "source": {"kind": "general"}},
+                {"id": "body.window.regulator.right", "label": "Door window regulator, right", "type": "box", "center": [1150, -805, 590], "size": [520, 25, 360], "form": "window-regulator", "where": "Inside the right door, between the door skin and the trim panel.", "source": {"kind": "general"}}
+              ]
+            },
+            {
+              "name": "Front Door Window Motor",
+              "shapes": [
+                {"id": "body.window.motor.left", "label": "Door window motor, left", "type": "box", "center": [1330, 803, 400], "size": [110, 30, 80], "form": "electric-pump", "where": "Inside the left door, low down at the rear of the regulator.", "source": {"kind": "general"}},
+                {"id": "body.window.motor.right", "label": "Door window motor, right", "type": "box", "center": [1330, -803, 400], "size": [110, 30, 80], "form": "electric-pump", "where": "Inside the right door, low down at the rear of the regulator.", "source": {"kind": "general"}}
+              ]
+            },
+            {
+              "name": "Quarter Window Regulator",
+              "shapes": [
+                {"id": "body.quarter.regulator.left", "label": "Rear side window regulator, left", "type": "box", "center": [1920, 705, 730], "size": [300, 25, 300], "form": "window-regulator", "where": "In the left rear side panel, behind the door.", "source": {"kind": "general"}},
+                {"id": "body.quarter.regulator.right", "label": "Rear side window regulator, right", "type": "box", "center": [1920, -705, 730], "size": [300, 25, 300], "form": "window-regulator", "where": "In the right rear side panel, behind the door.", "source": {"kind": "general"}}
+              ]
+            },
+            {
+              "name": "Quarter Window Motor",
+              "shapes": [
+                {"id": "body.quarter.motor.left", "label": "Rear side window motor, left", "type": "box", "center": [1900, 700, 545], "size": [100, 40, 70], "form": "electric-pump", "where": "In the left rear side panel, below its regulator.", "source": {"kind": "general"}},
+                {"id": "body.quarter.motor.right", "label": "Rear side window motor, right", "type": "box", "center": [1900, -700, 545], "size": [100, 40, 70], "form": "electric-pump", "where": "In the right rear side panel, below its regulator.", "source": {"kind": "general"}}
+              ]
+            },
+            {
+              "name": "Power Window Switch",
+              "location": {"text": "In the door.", "source": {"kind": "manual", "pages": [2894]}},
+              "shapes": [
+                {"id": "body.window.switches", "label": "Power window switch module", "type": "box", "center": [1300, 745, 650], "size": [100, 40, 16], "form": "sensor", "where": "In the driver's (left) door, on the armrest.", "source": {"kind": "manual", "pages": [2894], "note": "grid 8cQ: 'in door'; on the armrest is general knowledge"}}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body.wipers",
+          "name": "Wipers and washers",
+          "summary": "Wiper motor and linkage, washer tank, pumps and nozzles",
+          "paths": [["Wiper and Washer Systems"]],
+          "components": [],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Wiper Motor",
+              "shapes": [
+                {"id": "body.wipers", "label": "Wiper motor and linkage", "type": "box", "center": [305, 0, 845], "size": [80, 1050, 50], "where": "Under the cowl panel at the base of the windshield.", "source": {"kind": "general"}, "form": "wiper-linkage"}
+              ]
+            },
+            {
+              "name": "Windshield Washer Reservoir",
+              "shapes": [
+                {"id": "body.washer", "label": "Washer fluid tank", "type": "box", "center": [-420, 770, 500], "size": [150, 110, 250], "where": "Front left wheel housing, ahead of the wheel behind the liner. The filler neck comes up at the left of the cowl.", "source": {"kind": "manual", "pages": [3264]}, "form": "reservoir"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "body.exterior",
+          "name": "Bumpers, fenders, spoiler and trim",
+          "summary": "Bumper covers, fenders, underbody covers, the extending rear spoiler and exterior trim",
+          "paths": [["Body and Frame", "Bumper"], ["Body and Frame", "Fender"], ["Body and Frame", "Exterior Moulding / Trim"], ["Body and Frame", "Grille"], ["Body and Frame", "Spoilers, Flaps, and Air Dams"], ["Body and Frame", "Cowl"], ["Body and Frame", "Unibody"], ["Body and Frame", "Weatherstrip"], ["Body and Frame", "Paint, Striping and Decals"]],
+          "components": ["Active Spoiler Switch"],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Spoiler",
+              "shapes": [
+                {"id": "body.spoiler", "label": "Extending rear spoiler", "type": "box", "center": [3100, 0, 885], "size": [230, 900, 40], "where": "In the engine lid, at its rear edge.", "source": {"kind": "general", "note": "size and slope taken from the 997.2 model's engine lid"}, "form": "spoiler", "rot": [0, 0, -28]}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "interior",
+      "name": "Interior & safety",
+      "color": "#b39a7c",
+      "summary": "Seats, dashboard and instruments, airbags and rollover protection",
+      "location": {"text": "The cabin: two front seats, two small rear seats, the dashboard with the instrument cluster on the left, and the rollover protection behind the rear seats.", "source": {"kind": "general"}},
+      "explode": [0, 0, 800],
+      "shapes": [],
+      "assemblies": [
+        {
+          "id": "interior.seats",
+          "name": "Seats",
+          "summary": "Front and rear seats, power adjustment, memory and heating",
+          "paths": [["Body and Frame", "Seats"]],
+          "components": ["Power Seat Switch", "Seat Temperature Switch", "Power Seat Control Module", "Memory Positioning Systems"],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Seats",
+              "shapes": [
+                {"id": "interior.seat.left", "label": "Driver's seat", "type": "box", "form": "seat", "center": [1230, 365, 335], "size": [520, 500, 120], "where": "Front left. Power adjustment (P15) and heating (342).", "source": {"kind": "general", "note": "position matched to the interior of the 997.2 model"}},
+                {"id": "interior.seat.right", "label": "Passenger seat", "type": "box", "form": "seat", "center": [1230, -365, 335], "size": [520, 500, 120], "where": "Front right. Power adjustment (P15) and heating (342).", "source": {"kind": "general", "note": "position matched to the interior of the 997.2 model"}},
+                {"id": "interior.backrest.left", "label": "Driver's backrest", "type": "box", "form": "backrest", "center": [1654, 365, 736], "size": [130, 500, 760], "rot": [0, 0, -18], "where": "Front left. Holds the side airbag.", "source": {"kind": "general", "note": "position matched to the interior of the 997.2 model"}},
+                {"id": "interior.backrest.right", "label": "Passenger backrest", "type": "box", "form": "backrest", "center": [1654, -365, 736], "size": [130, 500, 760], "rot": [0, 0, -18], "where": "Front right. Holds the side airbag.", "source": {"kind": "general", "note": "position matched to the interior of the 997.2 model"}},
+                {"id": "interior.rearseat.left", "label": "Rear seat, left", "type": "box", "form": "seat", "center": [2010, 330, 590], "size": [320, 420, 130], "where": "Rear left of the cabin.", "source": {"kind": "general"}},
+                {"id": "interior.rearseat.right", "label": "Rear seat, right", "type": "box", "form": "seat", "center": [2010, -330, 590], "size": [320, 420, 130], "where": "Rear right of the cabin.", "source": {"kind": "general"}},
+                {"id": "interior.rearbackrest.left", "label": "Rear backrest, left", "type": "box", "form": "backrest", "center": [2092, 330, 810], "size": [90, 420, 360], "rot": [0, 0, -6], "where": "Behind the left rear seat cushion, against the roll-over protection frame. Folds forward.", "source": {"kind": "general"}},
+                {"id": "interior.rearbackrest.right", "label": "Rear backrest, right", "type": "box", "form": "backrest", "center": [2092, -330, 810], "size": [90, 420, 360], "rot": [0, 0, -6], "where": "Behind the right rear seat cushion, against the roll-over protection frame. Folds forward.", "source": {"kind": "general"}}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "interior.dash",
+          "name": "Dashboard, instruments and pedals",
+          "summary": "Dashboard, instrument cluster, Sport Chrono clock and the pedal assembly",
+          "paths": [["Instrument Panel, Gauges and Warning Indicators"]],
+          "components": ["Dashboard / Instrument Panel", "Driver/Vehicle Information Display", "Temperature Gauge", "Accelerator Pedal Position Sensor", "Oil Pressure Gauge", "Oil Temperature Gauge"],
+          "shapes": [
+            {"id": "interior.pedals", "label": "Pedal assembly", "type": "box", "center": [700, 400, 390], "size": [110, 330, 240], "where": "Driver's footwell: clutch, brake, accelerator from left to right.", "source": {"kind": "general"}, "form": "pedal-box"}
+          ],
+          "parts": [
+            {
+              "name": "Dashboard / Instrument Panel",
+              "shapes": [
+                {"id": "interior.dash", "label": "Dashboard", "type": "box", "center": [700, 0, 715], "size": [210, 1560, 220], "where": "Across the front of the cabin below the windshield.", "source": {"kind": "general", "note": "position matched to the interior of the 997.2 model"}, "form": "dashboard"}
+              ]
+            },
+            {
+              "name": "Instrument Cluster / Carrier",
+              "shapes": [
+                {"id": "interior.cluster", "label": "Instrument cluster", "type": "box", "center": [770, 345, 830], "size": [120, 400, 125], "where": "Dashboard, in front of the driver. Black dials (022).", "source": {"kind": "general", "note": "position matched to the interior of the 997.2 model"}, "form": "cluster"}
+              ]
+            },
+            {
+              "name": "Clock",
+              "shapes": [
+                {"id": "interior.chrono", "label": "Sport Chrono stopwatch", "type": "cyl", "axis": "x", "center": [690, 0, 850], "radius": 42, "length": 46, "rot": [0, 0, 12], "where": "On top of the dashboard, centre. Part of Sport Chrono Package Plus (640).", "source": {"kind": "general"}, "form": "dash-clock"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "interior.trim",
+          "name": "Interior trim",
+          "summary": "Carpets, console, door and side trim, glove box and storage",
+          "paths": [["Body and Frame", "Interior Moulding / Trim"]],
+          "components": [],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Console",
+              "shapes": [
+                {"id": "interior.console", "label": "Centre console", "type": "box", "center": [1250, 0, 390], "size": [800, 200, 160], "form": "centre-console", "where": "Between the front seats, over the tunnel; the gear lever and parking brake come up through it.", "source": {"kind": "general"}}
+              ]
+            },
+            {
+              "name": "Carpet",
+              "shapes": [
+                {"id": "interior.carpet.left", "label": "Floor carpet, left", "type": "box", "center": [1100, 370, 240], "size": [900, 480, 12], "form": "floor-mat", "where": "Left footwell and floor under the seat.", "source": {"kind": "general"}},
+                {"id": "interior.carpet.right", "label": "Floor carpet, right", "type": "box", "center": [1100, -370, 240], "size": [900, 480, 12], "form": "floor-mat", "where": "Right footwell and floor under the seat.", "source": {"kind": "general"}}
+              ]
+            },
+            {
+              "name": "Sun Visor",
+              "shapes": [
+                {"id": "interior.visor.left", "label": "Sun visor, left", "type": "box", "center": [1060, 320, 1165], "size": [150, 300, 18], "rot": [0, 0, 25], "form": "sun-visor", "where": "Under the windshield frame, folded up against it.", "source": {"kind": "general"}},
+                {"id": "interior.visor.right", "label": "Sun visor, right", "type": "box", "center": [1060, -320, 1165], "size": [150, 300, 18], "rot": [0, 0, 25], "form": "sun-visor", "where": "Under the windshield frame, folded up against it.", "source": {"kind": "general"}}
+              ]
+            },
+            {
+              "name": "Scuff Plate",
+              "shapes": [
+                {"id": "interior.scuff.left", "label": "Sill scuff plate, left", "type": "box", "center": [1080, 790, 236], "size": [1000, 50, 8], "form": "scuff-plate", "where": "On the left door sill.", "source": {"kind": "general"}},
+                {"id": "interior.scuff.right", "label": "Sill scuff plate, right", "type": "box", "center": [1080, -790, 236], "size": [1000, 50, 8], "form": "scuff-plate", "where": "On the right door sill.", "source": {"kind": "general"}}
+              ]
+            },
+            {
+              "name": "Trim Panel",
+              "shapes": [
+                {"id": "interior.doortrim.left", "label": "Door trim panel, left", "type": "box", "center": [1205, 780, 560], "size": [790, 20, 440], "form": "door-trim", "where": "Inside of the left door: armrest, pull handle and speaker grille.", "source": {"kind": "general"}},
+                {"id": "interior.doortrim.right", "label": "Door trim panel, right", "type": "box", "center": [1205, -780, 560], "size": [790, 20, 440], "form": "door-trim", "where": "Inside of the right door: armrest, pull handle and speaker grille.", "source": {"kind": "general"}}
+              ]
+            },
+            {
+              "name": "Glove Compartment",
+              "shapes": [
+                {"id": "interior.glovebox", "label": "Glove compartment", "type": "box", "center": [785, -455, 690], "size": [50, 300, 140], "form": "glovebox", "where": "Dashboard, passenger side, below the top.", "source": {"kind": "general"}}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "interior.restraints",
+          "name": "Airbags and seat belts",
+          "summary": "Airbags, their control unit and sensors, seat belts and tensioners",
+          "paths": [["Restraints and Safety Systems"]],
+          "components": ["Repairs and Inspections Required After a Collision"],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Air Bag Control Module",
+              "shapes": [
+                {"id": "interior.airbagecu", "label": "Airbag control unit", "type": "box", "center": [1350, 0, 300], "size": [150, 120, 50], "where": "On the tunnel under the centre console.", "source": {"kind": "manual", "pages": [5072, 2894]}, "form": "module"}
+              ]
+            }
+          ]
+        },
+        {
+          "id": "interior.rollover",
+          "name": "Rollover protection",
+          "summary": "The pop-up rollover bars behind the rear seats and their control unit",
+          "paths": [["Body and Frame", "Roll Bar"]],
+          "components": ["Roll Bar Control Module"],
+          "shapes": [],
+          "parts": [
+            {
+              "name": "Roll Bar",
+              "shapes": [
+                {"id": "interior.rollover.left", "label": "Rollover bar, left", "type": "box", "center": [2205, 330, 880], "size": [90, 330, 300], "where": "Behind the left rear seat, part of the roll-over protection frame that spans the car.", "source": {"kind": "manual", "pages": [3570]}, "form": "roll-hoop"},
+                {"id": "interior.rollover.right", "label": "Rollover bar, right", "type": "box", "center": [2205, -330, 880], "size": [90, 330, 300], "where": "Behind the right rear seat, part of the roll-over protection frame that spans the car.", "source": {"kind": "manual", "pages": [3570]}, "form": "roll-hoop"}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "reference": {
+    "id": "reference",
+    "name": "Reference",
+    "color": "#8b97a6",
+    "summary": "Service schedule, specifications, wiring diagrams, bulletins and fault codes",
+    "assemblies": [
+      {"id": "reference.service", "name": "Service schedule and general maintenance", "default": true, "summary": "Service intervals, lifting the car and other maintenance pages that belong to no single part", "components": []},
+      {"id": "reference.specs", "name": "Specifications", "summary": "The manual's specification tables by subject", "components": ["Mechanical Specifications", "Electrical Specifications", "Pressure, Vacuum and Temperature Specifications", "Capacity Specifications", "Fluid Type Specifications", "Specifications"]},
+      {"id": "reference.diagrams", "name": "Wiring diagrams and locations", "summary": "Wiring diagram sheets, connector views, and the component and splice location tables", "components": ["Electrical Diagrams", "Diagram Information and Instructions", "Connector Views", "Fiber Optic Diagrams", "Diagrams", "Locations"]},
+      {"id": "reference.tsb", "name": "Technical service bulletins", "summary": "All bulletins in the manual", "components": ["Technical Service Bulletins"]},
+      {"id": "reference.dtc", "name": "Fault codes (DTC)", "summary": "One chart page per fault code", "components": ["A L L Diagnostic Trouble Codes ( DTC )", "Diagnostic Trouble Codes"]}
+    ],
+    "rename": {"A L L Diagnostic Trouble Codes ( DTC )": "Fault code charts", "Diagnostic Trouble Codes": "Fault codes: how to read them", "Maintenance": "Maintenance: general", "Diagrams": "Diagrams: components and splices"}
+  },
+  "manualMap": [
+    {"path": ["A L L Diagnostic Trouble Codes ( DTC )"], "system": "@xref"},
+    {"path": ["Diagnostic Trouble Codes"], "system": "@xref"},
+    {"path": ["Maintenance"], "system": "@xref"},
+    {"path": ["Locations"], "system": "@xref"},
+    {"path": ["Diagrams"], "system": "@xref"},
+    {"path": ["Specifications"], "system": "@xref"},
+    {"path": ["Technical Service Bulletins"], "system": "@xref"},
+    {"path": ["Testing and Inspection"], "system": "front-suspension"},
+    {"path": ["Relays and Modules", "Relays and Modules - Accessories and Optional Equipment"], "system": "electrical"},
+    {"path": ["Relays and Modules", "Relays and Modules - Accessories and Optional Equipment", "Navigation Module"], "system": "electrical", "notFitted": "PCM navigation is not fitted"},
+    {"path": ["Relays and Modules", "Relays and Modules - Accessories and Optional Equipment", "Parking Assist Control Module"], "system": "electrical", "notFitted": "ParkAssist is not on the option list"},
+    {"path": ["Relays and Modules", "Relays and Modules - Accessories and Optional Equipment", "Communications Control Module"], "system": "electrical", "notFitted": "Telephone module is not on the option list"},
+    {"path": ["Relays and Modules", "Relays and Modules - Body and Frame"], "system": "body"},
+    {"path": ["Relays and Modules", "Relays and Modules - Body and Frame", "Roll Bar Control Module"], "system": "interior"},
+    {"path": ["Relays and Modules", "Relays and Modules - Body and Frame", "Power Seat Control Module"], "system": "interior"},
+    {"path": ["Relays and Modules", "Relays and Modules - Brakes and Traction Control"], "system": "brakes"},
+    {"path": ["Relays and Modules", "Relays and Modules - Cooling System"], "system": "cooling"},
+    {"path": ["Relays and Modules", "Relays and Modules - HVAC"], "system": "hvac"},
+    {"path": ["Relays and Modules", "Relays and Modules - Lighting and Horns"], "system": "electrical"},
+    {"path": ["Relays and Modules", "Relays and Modules - Power and Ground Distribution"], "system": "electrical"},
+    {"path": ["Relays and Modules", "Relays and Modules - Powertrain Management"], "system": "electrical"},
+    {"path": ["Relays and Modules", "Relays and Modules - Powertrain Management", "Relays and Modules - Fuel Delivery and Air Induction"], "system": "fuel"},
+    {"path": ["Relays and Modules", "Relays and Modules - Powertrain Management", "Relays and Modules - Emission Control Systems"], "system": "intake-exhaust"},
+    {"path": ["Relays and Modules", "Relays and Modules - Restraints and Safety Systems"], "system": "interior"},
+    {"path": ["Relays and Modules", "Relays and Modules - Starting and Charging"], "system": "electrical"},
+    {"path": ["Relays and Modules", "Relays and Modules - Steering and Suspension"], "system": ["front-suspension", "rear-suspension"]},
+    {"path": ["Relays and Modules", "Relays and Modules - Steering and Suspension", "Relays and Modules - Steering"], "system": "front-suspension"},
+    {"path": ["Relays and Modules", "Relays and Modules - Steering and Suspension", "Relays and Modules - Wheels and Tires"], "system": ["front-suspension", "rear-suspension"]},
+    {"path": ["Relays and Modules", "Relays and Modules - Transmission and Drivetrain"], "system": "transmission", "notFitted": "Tiptronic S only; this car has the six-speed manual"},
+    {"path": ["Relays and Modules", "Relays and Modules - Windows and Glass"], "system": "body"},
+    {"path": ["Relays and Modules", "Relays and Modules - Wiper and Washer Systems"], "system": "body"},
+    {"path": ["Sensors and Switches", "Sensors and Switches - Accessories and Optional Equipment"], "system": "electrical"},
+    {"path": ["Sensors and Switches", "Sensors and Switches - Accessories and Optional Equipment", "Parking Assist Distance Sensor"], "system": "electrical", "notFitted": "ParkAssist is not on the option list"},
+    {"path": ["Sensors and Switches", "Sensors and Switches - Body and Frame"], "system": "body"},
+    {"path": ["Sensors and Switches", "Sensors and Switches - Body and Frame", "Sunroof / Moonroof Switch"], "system": "body", "notFitted": "Coupe and Targa only; this car is a Cabriolet"},
+    {"path": ["Sensors and Switches", "Sensors and Switches - Body and Frame", "Power Seat Switch"], "system": "interior"},
+    {"path": ["Sensors and Switches", "Sensors and Switches - Body and Frame", "Seat Temperature Switch"], "system": "interior"},
+    {"path": ["Sensors and Switches", "Sensors and Switches - Brakes and Traction Control"], "system": "brakes"},
+    {"path": ["Sensors and Switches", "Sensors and Switches - Cooling System"], "system": "cooling"},
+    {"path": ["Sensors and Switches", "Sensors and Switches - Cruise Control"], "system": "electrical"},
+    {"path": ["Sensors and Switches", "Sensors and Switches - Engine"], "system": "engine"},
+    {"path": ["Sensors and Switches", "Sensors and Switches - HVAC"], "system": "hvac"},
+    {"path": ["Sensors and Switches", "Sensors and Switches - Instrument Panel"], "system": "interior"},
+    {"path": ["Sensors and Switches", "Sensors and Switches - Instrument Panel", "Fuel Gauge Sender"], "system": "fuel"},
+    {"path": ["Sensors and Switches", "Sensors and Switches - Instrument Panel", "Brake Pad Wear Sensor"], "system": "brakes"},
+    {"path": ["Sensors and Switches", "Sensors and Switches - Instrument Panel", "Parking Brake Warning Switch"], "system": "brakes"},
+    {"path": ["Sensors and Switches", "Sensors and Switches - Lighting and Horns"], "system": "electrical"},
+    {"path": ["Sensors and Switches", "Sensors and Switches - Powertrain Management"], "system": "engine"},
+    {"path": ["Sensors and Switches", "Sensors and Switches - Powertrain Management", "Sensors and Switches - Fuel Delivery and Air Induction"], "system": "intake-exhaust"},
+    {"path": ["Sensors and Switches", "Sensors and Switches - Restraints and Safety Systems"], "system": "interior"},
+    {"path": ["Sensors and Switches", "Sensors and Switches - Starting and Charging"], "system": "electrical"},
+    {"path": ["Sensors and Switches", "Sensors and Switches - Starting and Charging", "Neutral Safety Switch"], "system": "transmission", "notFitted": "Tiptronic S only; this car has the six-speed manual"},
+    {"path": ["Sensors and Switches", "Sensors and Switches - Steering and Suspension"], "system": ["front-suspension", "rear-suspension"]},
+    {"path": ["Sensors and Switches", "Sensors and Switches - Steering and Suspension", "Sensors and Switches - Steering"], "system": "front-suspension"},
+    {"path": ["Sensors and Switches", "Sensors and Switches - Steering and Suspension", "Sensors and Switches - Wheels and Tires"], "system": ["front-suspension", "rear-suspension"]},
+    {"path": ["Sensors and Switches", "Sensors and Switches - Transmission and Drivetrain"], "system": "transmission", "notFitted": "Tiptronic S only; this car has the six-speed manual"},
+    {"path": ["Sensors and Switches", "Sensors and Switches - Windows and Glass"], "system": "body"},
+    {"path": ["Sensors and Switches", "Sensors and Switches - Wiper and Washer Systems"], "system": "body"},
+    {"path": ["Engine, Cooling and Exhaust", "Engine"], "system": "engine"},
+    {"path": ["Engine, Cooling and Exhaust", "Engine", "Water Pump"], "system": "cooling"},
+    {"path": ["Engine, Cooling and Exhaust", "Engine", "Water Pump Gasket"], "system": "cooling"},
+    {"path": ["Engine, Cooling and Exhaust", "Engine", "Thermostat Gasket"], "system": "cooling"},
+    {"path": ["Engine, Cooling and Exhaust", "Engine", "Air Filter Element"], "system": "intake-exhaust"},
+    {"path": ["Engine, Cooling and Exhaust", "Engine", "Exhaust Manifold Gasket"], "system": "intake-exhaust"},
+    {"path": ["Engine, Cooling and Exhaust", "Engine", "Fuel Filter"], "system": "fuel"},
+    {"path": ["Engine, Cooling and Exhaust", "Cooling System"], "system": "cooling"},
+    {"path": ["Engine, Cooling and Exhaust", "Cooling System", "Heater Core"], "system": "hvac"},
+    {"path": ["Engine, Cooling and Exhaust", "Cooling System", "Heater Hose"], "system": "hvac"},
+    {"path": ["Engine, Cooling and Exhaust", "Exhaust System"], "system": "intake-exhaust"},
+    {"path": ["Powertrain Management", "Relays and Modules - Powertrain Management"], "system": "electrical"},
+    {"path": ["Powertrain Management", "Relays and Modules - Powertrain Management", "Relays and Modules - Fuel Delivery and Air Induction"], "system": "fuel"},
+    {"path": ["Powertrain Management", "Relays and Modules - Powertrain Management", "Relays and Modules - Emission Control Systems"], "system": "intake-exhaust"},
+    {"path": ["Powertrain Management", "Sensors and Switches - Powertrain Management"], "system": "engine"},
+    {"path": ["Powertrain Management", "Sensors and Switches - Powertrain Management", "Sensors and Switches - Fuel Delivery and Air Induction"], "system": "intake-exhaust"},
+    {"path": ["Powertrain Management", "Tune-up and Engine Performance Checks"], "system": "engine"},
+    {"path": ["Powertrain Management", "Computers and Control Systems"], "system": "engine"},
+    {"path": ["Powertrain Management", "Computers and Control Systems", "Engine Control Module"], "system": "electrical"},
+    {"path": ["Powertrain Management", "Computers and Control Systems", "Information Bus"], "system": "electrical"},
+    {"path": ["Powertrain Management", "Computers and Control Systems", "Relays and Modules - Computers and Control Systems"], "system": "electrical"},
+    {"path": ["Powertrain Management", "Computers and Control Systems", "Oxygen Sensor"], "system": "intake-exhaust"},
+    {"path": ["Powertrain Management", "Computers and Control Systems", "Air Flow Meter/Sensor"], "system": "intake-exhaust"},
+    {"path": ["Powertrain Management", "Computers and Control Systems", "Air Temperature Sensor ( Ambient / Intake )"], "system": "intake-exhaust"},
+    {"path": ["Powertrain Management", "Computers and Control Systems", "Throttle Position Sensor"], "system": "intake-exhaust"},
+    {"path": ["Powertrain Management", "Computers and Control Systems", "Idle Speed/Throttle Actuator - Electronic"], "system": "intake-exhaust"},
+    {"path": ["Powertrain Management", "Computers and Control Systems", "Coolant Temperature Sensor/Switch (For Computer)"], "system": "cooling"},
+    {"path": ["Powertrain Management", "Computers and Control Systems", "Accelerator Pedal Position Sensor"], "system": "interior"},
+    {"path": ["Powertrain Management", "Emission Control Systems"], "system": "intake-exhaust"},
+    {"path": ["Powertrain Management", "Emission Control Systems", "Evaporative Emissions System"], "system": "fuel"},
+    {"path": ["Powertrain Management", "Emission Control Systems", "Evaporative Emission Control Canister"], "system": "fuel"},
+    {"path": ["Powertrain Management", "Emission Control Systems", "Canister Purge Control Valve"], "system": "fuel"},
+    {"path": ["Powertrain Management", "Emission Control Systems", "Positive Crankcase Ventilation"], "system": "engine"},
+    {"path": ["Powertrain Management", "Emission Control Systems", "Positive Crankcase Ventilation Valve"], "system": "engine"},
+    {"path": ["Powertrain Management", "Emission Control Systems", "Oil Separator"], "system": "engine"},
+    {"path": ["Powertrain Management", "Fuel Delivery and Air Induction"], "system": "fuel"},
+    {"path": ["Powertrain Management", "Fuel Delivery and Air Induction", "Air Cleaner Housing"], "system": "intake-exhaust"},
+    {"path": ["Powertrain Management", "Fuel Delivery and Air Induction", "Air Filter Element"], "system": "intake-exhaust"},
+    {"path": ["Powertrain Management", "Fuel Delivery and Air Induction", "Air Flow Meter/Sensor"], "system": "intake-exhaust"},
+    {"path": ["Powertrain Management", "Fuel Delivery and Air Induction", "Throttle Body"], "system": "intake-exhaust"},
+    {"path": ["Powertrain Management", "Fuel Delivery and Air Induction", "Throttle Position Sensor"], "system": "intake-exhaust"},
+    {"path": ["Powertrain Management", "Fuel Delivery and Air Induction", "Variable Induction System"], "system": "intake-exhaust"},
+    {"path": ["Powertrain Management", "Fuel Delivery and Air Induction", "Idle Speed/Throttle Actuator - Electronic"], "system": "intake-exhaust"},
+    {"path": ["Powertrain Management", "Fuel Delivery and Air Induction", "Sensors and Switches - Fuel Delivery and Air Induction"], "system": "intake-exhaust"},
+    {"path": ["Powertrain Management", "Fuel Delivery and Air Induction", "Accelerator Pedal Position Sensor"], "system": "interior"},
+    {"path": ["Powertrain Management", "Ignition System"], "system": "engine"},
+    {"path": ["Powertrain Management", "Ignition System", "Ignition Switch"], "system": "electrical"},
+    {"path": ["Powertrain Management", "Ignition System", "Ignition Switch Lock Cylinder"], "system": "electrical"},
+    {"path": ["Powertrain Management", "Transmission Control Systems"], "system": "transmission", "notFitted": "Tiptronic S only; this car has the six-speed manual"},
+    {"path": ["Powertrain Management", "PROM - Programmable Read Only Memory"], "system": "electrical"},
+    {"path": ["Powertrain Management", "Diagrams"], "system": "engine"},
+    {"path": ["Powertrain Management", "Specifications"], "system": "engine"},
+    {"path": ["Powertrain Management", "Technical Service Bulletins"], "system": "engine"},
+    {"path": ["Powertrain Management", "Labor Times"], "system": "engine"},
+    {"path": ["Transmission and Drivetrain"], "system": "transmission"},
+    {"path": ["Transmission and Drivetrain", "Automatic Transmission/Transaxle"], "system": "transmission", "notFitted": "Tiptronic S only; this car has the six-speed manual"},
+    {"path": ["Transmission and Drivetrain", "Flex Plate"], "system": "transmission", "notFitted": "Tiptronic S only; this car has the six-speed manual"},
+    {"path": ["Transmission and Drivetrain", "Actuators and Solenoids - Transmission and Drivetrain"], "system": "transmission", "notFitted": "Tiptronic S only; this car has the six-speed manual"},
+    {"path": ["Transmission and Drivetrain", "Transmission Control Systems"], "system": "transmission", "notFitted": "Tiptronic S only; this car has the six-speed manual"},
+    {"path": ["Transmission and Drivetrain", "Relays and Modules - Transmission and Drivetrain"], "system": "transmission", "notFitted": "Tiptronic S only; this car has the six-speed manual"},
+    {"path": ["Transmission and Drivetrain", "Sensors and Switches - Transmission and Drivetrain"], "system": "transmission", "notFitted": "Tiptronic S only; this car has the six-speed manual"},
+    {"path": ["Transmission and Drivetrain", "Drive Axles, Bearings and Joints", "Wheel Bearing"], "system": ["front-suspension", "rear-suspension"]},
+    {"path": ["Transmission and Drivetrain", "Drive Axles, Bearings and Joints", "Wheel Hub"], "system": ["front-suspension", "rear-suspension"]},
+    {"path": ["Transmission and Drivetrain", "Drive Axles, Bearings and Joints", "Wheel Bearing, Bearing Retainer"], "system": ["front-suspension", "rear-suspension"]},
+    {"path": ["Transmission and Drivetrain", "Drive Axles, Bearings and Joints", "Wheel Bearing, Cover"], "system": ["front-suspension", "rear-suspension"]},
+    {"path": ["Brakes and Traction Control"], "system": "brakes"},
+    {"path": ["Starting and Charging"], "system": "electrical"},
+    {"path": ["Starting and Charging", "Starting System", "Neutral Safety Switch"], "system": "transmission", "notFitted": "Tiptronic S only; this car has the six-speed manual"},
+    {"path": ["Power and Ground Distribution"], "system": "electrical"},
+    {"path": ["Steering and Suspension"], "system": ["front-suspension", "rear-suspension"]},
+    {"path": ["Steering and Suspension", "Steering"], "system": "front-suspension"},
+    {"path": ["Steering and Suspension", "Relays and Modules - Steering and Suspension", "Relays and Modules - Steering"], "system": "front-suspension"},
+    {"path": ["Steering and Suspension", "Relays and Modules - Steering and Suspension", "Relays and Modules - Wheels and Tires"], "system": ["front-suspension", "rear-suspension"]},
+    {"path": ["Steering and Suspension", "Sensors and Switches - Steering and Suspension", "Sensors and Switches - Steering"], "system": "front-suspension"},
+    {"path": ["Steering and Suspension", "Sensors and Switches - Steering and Suspension", "Sensors and Switches - Wheels and Tires"], "system": ["front-suspension", "rear-suspension"]},
+    {"path": ["Steering and Suspension", "Suspension", "Rear Knuckle"], "system": "rear-suspension"},
+    {"path": ["Steering and Suspension", "Suspension", "Rear Cross-Member"], "system": "rear-suspension"},
+    {"path": ["Steering and Suspension", "Suspension", "Front Steering Knuckle"], "system": "front-suspension"},
+    {"path": ["Steering and Suspension", "Suspension", "Front Cross-Member"], "system": "front-suspension"},
+    {"path": ["Steering and Suspension", "Wheels and Tires", "Tire Monitoring System"], "system": ["front-suspension", "rear-suspension"]},
+    {"path": ["Steering and Suspension", "Wheels and Tires", "Relays and Modules - Wheels and Tires"], "system": ["front-suspension", "rear-suspension"]},
+    {"path": ["Steering and Suspension", "Wheels and Tires", "Sensors and Switches - Wheels and Tires"], "system": ["front-suspension", "rear-suspension"]},
+    {"path": ["Steering and Suspension", "Wheels and Tires", "Tire Pressure Module"], "system": ["front-suspension", "rear-suspension"]},
+    {"path": ["Steering and Suspension", "Wheels and Tires", "Tire Pressure Monitor Antenna"], "system": ["front-suspension", "rear-suspension"]},
+    {"path": ["Steering and Suspension", "Wheels and Tires", "Tire Pressure Sensor"], "system": ["front-suspension", "rear-suspension"]},
+    {"path": ["Heating and Air Conditioning"], "system": "hvac"},
+    {"path": ["Restraints and Safety Systems"], "system": "interior"},
+    {"path": ["Accessories and Optional Equipment"], "system": "electrical"},
+    {"path": ["Accessories and Optional Equipment", "Navigation System"], "system": "electrical", "notFitted": "PCM navigation is not fitted"},
+    {"path": ["Accessories and Optional Equipment", "Global Positioning System"], "system": "electrical", "notFitted": "PCM navigation is not fitted"},
+    {"path": ["Accessories and Optional Equipment", "Antenna, Navigation"], "system": "electrical", "notFitted": "PCM navigation is not fitted"},
+    {"path": ["Accessories and Optional Equipment", "Navigation Display"], "system": "electrical", "notFitted": "PCM navigation is not fitted"},
+    {"path": ["Accessories and Optional Equipment", "Navigation Module"], "system": "electrical", "notFitted": "PCM navigation is not fitted"},
+    {"path": ["Accessories and Optional Equipment", "Navigation System, Booster"], "system": "electrical", "notFitted": "PCM navigation is not fitted"},
+    {"path": ["Accessories and Optional Equipment", "Navigation System, Sensor"], "system": "electrical", "notFitted": "PCM navigation is not fitted"},
+    {"path": ["Accessories and Optional Equipment", "Entertainment Systems", "DVD Player"], "system": "electrical", "notFitted": "PCM navigation is not fitted"},
+    {"path": ["Accessories and Optional Equipment", "Cellular Phone"], "system": "electrical", "notFitted": "Telephone module is not on the option list"},
+    {"path": ["Accessories and Optional Equipment", "Collision Avoidance and Parking Assist Systems"], "system": "electrical", "notFitted": "ParkAssist is not on the option list"},
+    {"path": ["Accessories and Optional Equipment", "Parking Assist Control Module"], "system": "electrical", "notFitted": "ParkAssist is not on the option list"},
+    {"path": ["Accessories and Optional Equipment", "Parking Assist Distance Sensor"], "system": "electrical", "notFitted": "ParkAssist is not on the option list"},
+    {"path": ["Accessories and Optional Equipment", "Garage Door Opener Transmitter"], "system": "electrical"},
+    {"path": ["Accessories and Optional Equipment", "Garage Door Opener Control Head"], "system": "electrical"},
+    {"path": ["Accessories and Optional Equipment", "Tire Pressure Monitor Antenna"], "system": "electrical"},
+    {"path": ["Accessories and Optional Equipment", "Antenna", "Tire Pressure Monitor Antenna"], "system": "electrical"},
+    {"path": ["Accessories and Optional Equipment", "Antenna", "Global Positioning System Antenna"], "system": "electrical", "notFitted": "PCM navigation is not fitted"},
+    {"path": ["Body and Frame"], "system": "body"},
+    {"path": ["Body and Frame", "Seats"], "system": "interior"},
+    {"path": ["Body and Frame", "Interior Moulding / Trim"], "system": "interior"},
+    {"path": ["Body and Frame", "Roll Bar"], "system": "interior"},
+    {"path": ["Body and Frame", "Frame"], "system": ["front-suspension", "rear-suspension"]},
+    {"path": ["Body and Frame", "Body Control Systems"], "system": "electrical"},
+    {"path": ["Body and Frame", "Cabin Ventilation Grille"], "system": "hvac"},
+    {"path": ["Body and Frame", "Relays and Modules - Body and Frame", "Roll Bar Control Module"], "system": "interior"},
+    {"path": ["Body and Frame", "Relays and Modules - Body and Frame", "Power Seat Control Module"], "system": "interior"},
+    {"path": ["Body and Frame", "Sensors and Switches - Body and Frame", "Power Seat Switch"], "system": "interior"},
+    {"path": ["Body and Frame", "Sensors and Switches - Body and Frame", "Seat Temperature Switch"], "system": "interior"},
+    {"path": ["Body and Frame", "Sensors and Switches - Body and Frame", "Sunroof / Moonroof Switch"], "system": "body", "notFitted": "Coupe and Targa only; this car is a Cabriolet"},
+    {"path": ["Body and Frame", "Roof and Associated Components", "Sunroof / Moonroof"], "system": "body", "notFitted": "Coupe and Targa only; this car is a Cabriolet"},
+    {"path": ["Body and Frame", "Roof and Associated Components", "Hard Top"], "system": "body", "notFitted": "Hardtop is not on the option list"},
+    {"path": ["Cruise Control"], "system": "electrical"},
+    {"path": ["Instrument Panel, Gauges and Warning Indicators"], "system": "interior"},
+    {"path": ["Instrument Panel, Gauges and Warning Indicators", "Fuel Gauge Sender"], "system": "fuel"},
+    {"path": ["Instrument Panel, Gauges and Warning Indicators", "Oil Pressure Sender"], "system": "engine"},
+    {"path": ["Instrument Panel, Gauges and Warning Indicators", "Brake Pad Wear Sensor"], "system": "brakes"},
+    {"path": ["Instrument Panel, Gauges and Warning Indicators", "Parking Brake Warning Switch"], "system": "brakes"},
+    {"path": ["Instrument Panel, Gauges and Warning Indicators", "Temperature Sensor (Gauge)"], "system": "cooling"},
+    {"path": ["Instrument Panel, Gauges and Warning Indicators", "Low Tire Pressure Indicator"], "system": "interior"},
+    {"path": ["Instrument Panel, Gauges and Warning Indicators", "Tire Monitoring System"], "system": "interior"},
+    {"path": ["Instrument Panel, Gauges and Warning Indicators", "Tire Pressure Module"], "system": "interior"},
+    {"path": ["Instrument Panel, Gauges and Warning Indicators", "Tire Pressure Monitor Antenna"], "system": "interior"},
+    {"path": ["Instrument Panel, Gauges and Warning Indicators", "Tire Pressure Sensor"], "system": "interior"},
+    {"path": ["Lighting and Horns"], "system": "electrical"},
+    {"path": ["Windows and Glass"], "system": "body"},
+    {"path": ["Wiper and Washer Systems"], "system": "body"}
+  ]
+}

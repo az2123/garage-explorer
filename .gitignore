@@ -1,0 +1,36 @@
+# Yours, not the project's: your settings, a service manual, your own car's
+# records, and everything generated from them or written by the running app.
+config.json
+manual/
+my-car/
+service records/
+data/
+state/
+exports/
+**/manual-cache/
+
+# Python
+ingest/.venv/
+__pycache__/
+*.pyc
+
+# Node / build output
+node_modules/
+dist/
+build/
+.vite/
+*.tsbuildinfo
+
+# Secrets and local env
+.env
+.env.*
+
+# OS / editor
+Thumbs.db
+.DS_Store
+
+# Other 3D models and their sources: check a model's licence before sharing
+# it. The bundled Speedster model is tracked with its own license.txt.
+3d-sources/
+app/public/models/*
+!app/public/models/speedster/

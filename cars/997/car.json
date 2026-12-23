@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "997",
+  "app": {
+    "name": "997 Garage Explorer",
+    "shortName": "997 Garage",
+    "description": "A 3D parts guide to the 2006 911 Carrera S Cabriolet (997.1): where each part is, how its systems fit together and what tends to fail. Add a service manual and your own records to see procedures and service history. Runs on your own PC."
+  },
+  "make": "Porsche",
+  "platform": "997.1",
+  "engine": "M97",
+  "driverSide": "left",
+  "views": {
+    "about": "Changes to the app's default views (app/src/views.ts), by view id. region: the area framed, centre in car mm (x rearward from the front axle, y left, z up) and radius. hide: panels of the drawn body lifted off. On this car the top view looks down into the rear engine bay with the lid off, and the front compartment is the luggage compartment.",
+    "top": {"region": {"center": [2850, 0, 600], "radius": 1050}, "hide": ["rearLid"]},
+    "rear": {"region": {"center": [3150, 0, 480], "radius": 1050}},
+    "frunk": {"region": {"center": [-380, 0, 600], "radius": 950}}
+  },
+  "manual": {
+    "about": "How Porsche writes part numbers and special-tool numbers, as regular expressions read by ingest/ingest_manual.py (see Formats there). Part numbers are shown as 997.618.172.16. titleIncludes: words the cover page of this car's manual must mention, so a manual for another car is caught (ingest/check_manual.py).",
+    "partNumberInText": "(?<![\\w.])(?=[A-Z0-9]{0,2}\\d)([A-Z0-9]{3})[ .](\\d{3})[ .](\\d{3})[ .](\\d{2})(?![\\w])",
+    "oemNumber": "([0-9A-Z]{3})(\\d{3})(\\d{3})(\\d{2})([0-9A-Z]{0,3})",
+    "toolNumber": "(?<![\\w./])(9\\d{3}(?:/\\d+)?|P \\d{2,4}[a-z]?(?:/\\d+)?|VW \\d{3,4}[a-z]?)(?![\\w])",
+    "numberJoin": ".",
+    "titleIncludes": ["911", "997"]
+  }
+}

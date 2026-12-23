@@ -1,0 +1,100 @@
+{
+  "about": "The drawn body of this car (used when there is no 3D body model, or with the Shell button): a 997 Cabriolet loft. Stations along the car are written [where, k]: f = ahead of the front axle (k x the front overhang), c = between the axles (k x the wheelbase, 0 at the front axle), r = behind the rear axle (k x the rear overhang). The app draws a plain generic body when this file is missing.",
+  "licence": "CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/), not the MIT licence of the code: values in this file were measured from, or fitted to, the 3D model \"2011 Porsche 911 Speedster (997-2)\" by Ddiaz Design (https://sketchfab.com/ddiaz-design). The credit and what was changed are in cars/997/LICENSE.md.",
+  "curves": {
+    "about": "Key points [where, k, value]. halfWidth values are fractions of half the car's width; bottom, shoulder and centre are heights in mm. topRise: how quickly the top rises from the shoulder to the centre line.",
+    "topRise": 1.25,
+    "halfWidth": [
+      ["f", 1, 0.44],
+      ["f", 0.96, 0.66],
+      ["f", 0.86, 0.82],
+      ["f", 0.62, 0.93],
+      ["f", 0.25, 0.975],
+      ["c", 0, 0.985],
+      ["c", 0.3, 0.975],
+      ["c", 0.65, 0.98],
+      ["c", 0.88, 0.995],
+      ["c", 1, 1],
+      ["r", 0.4, 0.99],
+      ["r", 0.75, 0.94],
+      ["r", 0.92, 0.84],
+      ["r", 1, 0.56]
+    ],
+    "bottom": [
+      ["f", 1, 275],
+      ["f", 0.93, 200],
+      ["f", 0.7, 155],
+      ["c", 0, 140],
+      ["c", 1, 140],
+      ["r", 0.45, 175],
+      ["r", 0.8, 265],
+      ["r", 1, 340]
+    ],
+    "shoulder": [
+      ["f", 1, 470],
+      ["f", 0.92, 585],
+      ["f", 0.7, 680],
+      ["f", 0.35, 745],
+      ["c", 0, 772],
+      ["c", 0.13, 805],
+      ["c", 0.265, 872],
+      ["c", 0.38, 902],
+      ["c", 0.72, 922],
+      ["c", 0.9, 950],
+      ["r", 0.15, 952],
+      ["r", 0.45, 915],
+      ["r", 0.78, 850],
+      ["r", 0.94, 795],
+      ["r", 1, 715]
+    ],
+    "centre": [
+      ["f", 1, 465],
+      ["f", 0.92, 560],
+      ["f", 0.7, 640],
+      ["f", 0.35, 700],
+      ["c", 0, 735],
+      ["c", 0.13, 790],
+      ["c", 0.265, 880],
+      ["c", 0.38, 905],
+      ["c", 0.9, 955],
+      ["r", 0.2, 950],
+      ["r", 0.53, 900],
+      ["r", 0.78, 850],
+      ["r", 0.94, 790],
+      ["r", 1, 700]
+    ]
+  },
+  "openings": {
+    "about": "Where the cabin opening, the front lid and the rear lid start and end along the car.",
+    "cabin": [["c", 0.3], ["c", 0.955]],
+    "hood": [["f", 0.7], ["c", 0.255]],
+    "rearLid": [["r", 0.23], ["r", 0.85]]
+  },
+  "arches": {
+    "about": "How far the wheel arches stand off the tyres (front, rear) and the wheel wells off the tyres' inner faces (well), mm.",
+    "front": 55,
+    "rear": 58,
+    "well": 60
+  },
+  "panels": {
+    "about": "cabinInset: how far in from the body side the cabin opening starts, mm. hoodWidth and rearLidWidth: the lids' width as a fraction of the body's. frontBumperTop and rearBumperTop: the height up to which the ends count as bumper, mm.",
+    "cabinInset": 170,
+    "hoodWidth": 0.8,
+    "rearLidWidth": 0.66,
+    "frontBumperTop": 610,
+    "rearBumperTop": 730
+  },
+  "windshield": {
+    "about": "base and head: where the cowl and the header are along the car. baseHeight: cowl height, mm. headDrop: how far the header sits below the car's overall height, mm. baseWidth and headWidth: half-widths as fractions of half the car's width. sweep: how far the sides wrap back, mm, and sweepTaper how much less at the top. crown: how much the sides of the header drop, mm. frame: radius of the frame tube, m.",
+    "base": ["c", 0.26],
+    "head": ["c", 0.525],
+    "baseHeight": 885,
+    "headDrop": 24,
+    "baseWidth": 0.76,
+    "headWidth": 0.625,
+    "sweep": 130,
+    "sweepTaper": 0.4,
+    "crown": 18,
+    "frame": 0.028
+  }
+}

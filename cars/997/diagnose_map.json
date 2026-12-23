@@ -1,0 +1,1928 @@
+{
+  "schema": 1,
+  "about": "Hand-authored. What holds for any car of this model: symptoms with their candidate parts, known weak points and the wording that links fault-code charts to parts. Every statement carries a source: a manual page, or 'general' (shown as general knowledge - verify). One owner's open issues and history are kept apart, in diagnose_map.json in the folder MY_CAR_DIR names. ingest/build_my_car.py joins the two, checks every node, shape and page and writes data/diagnose.json.",
+  "symptoms": [
+    {
+     "id": "coolant-smell",
+     "title": "Coolant smell or steam after a drive, coolant loss",
+     "keywords": [
+      "coolant",
+      "smell",
+      "steam",
+      "sweet",
+      "leak",
+      "antifreeze",
+      "level",
+      "loss"
+     ],
+     "candidates": [
+      {
+       "title": "Water pump",
+       "why": "",
+       "check": "Look at the pump housing behind the belt: dry residue is acceptable, wet drops mean replace.",
+       "nodes": [
+        "cooling.pump/water-pump"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         3130
+        ]
+       },
+       "pages": [
+        {
+         "page": 3130,
+         "label": "Bulletin 7/07: coolant pump criteria"
+        }
+       ]
+      },
+      {
+       "title": "Expansion tank, cap and bleeder valve",
+       "why": "",
+       "check": "Look for pink or white crust on and under the tank, then pressure-test the system at the tank.",
+       "nodes": [
+        "cooling.circuit/coolant-reservoir",
+        "cooling.circuit/radiator-cap"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         1979
+        ],
+        "note": "the pressure test"
+       },
+       "pages": [
+        {
+         "page": 1979,
+         "label": "Cooling system inspection and pressure test"
+        },
+        {
+         "page": 4643,
+         "label": "Coolant reservoir: removal"
+        }
+       ]
+      },
+      {
+       "title": "Hoses, pipes and their connectors",
+       "why": "Long pipes run the length of the car to the front radiators.",
+       "check": "With the system pressurised, look at every hose and line connection, front and rear, with the undertrays off.",
+       "nodes": [
+        "cooling.circuit/radiator-hose",
+        "cooling.circuit"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         1979
+        ]
+       },
+       "pages": [
+        {
+         "page": 1979,
+         "label": "Cooling system inspection"
+        }
+       ]
+      },
+      {
+       "title": "Front radiators",
+       "why": "Debris traps moisture against the cores.",
+       "check": "Look through the front bumper openings for wet or crusted corners; clean out leaves with a vacuum, never a steam cleaner.",
+       "nodes": [
+        "cooling.radiators/radiator"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         1979,
+         1982
+        ]
+       },
+       "pages": [
+        {
+         "page": 1982,
+         "label": "Cleaning the cooling air guides"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "overheating",
+     "title": "Engine running hot",
+     "keywords": [
+      "overheat",
+      "hot",
+      "temperature",
+      "gauge",
+      "fan"
+     ],
+     "candidates": [
+      {
+       "title": "Radiators and air ducts blocked",
+       "why": "The manual names dirty radiators as a cause of overheating.",
+       "check": "Look for leaves and dirt on the radiator faces and in the ducts; vacuum them out through the front apron openings.",
+       "nodes": [
+        "cooling.radiators/radiator",
+        "hvac.refrigerant/condenser-hvac"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         1979,
+         1980
+        ]
+       },
+       "pages": [
+        {
+         "page": 1979,
+         "label": "Cooling system inspection"
+        },
+        {
+         "page": 1982,
+         "label": "Cleaning the cooling air guides"
+        }
+       ]
+      },
+      {
+       "title": "Coolant level or a leak",
+       "why": "Low coolant shows as heat before it shows as a puddle.",
+       "check": "Level between MIN and MAX on the tank, cold; then a pressure test.",
+       "nodes": [
+        "cooling.circuit/coolant",
+        "cooling.circuit/coolant-reservoir"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         1979
+        ]
+       }
+      },
+      {
+       "title": "Water pump or belt",
+       "why": "",
+       "check": "Belt condition and tension; pump pulley for play.",
+       "nodes": [
+        "cooling.pump/water-pump",
+        "engine.accessory/drive-belt"
+       ],
+       "source": {
+        "kind": "general"
+       },
+       "pages": [
+        {
+         "page": 4729,
+         "label": "Drive belt: removal and installation"
+        }
+       ]
+      },
+      {
+       "title": "Radiator fans",
+       "why": "",
+       "check": "Both fans should run with the A/C on.",
+       "nodes": [
+        "cooling.general/radiator-cooling-fan-motor"
+       ],
+       "source": {
+        "kind": "general"
+       }
+      },
+      {
+       "title": "Thermostat",
+       "why": "The manual only covers a thermostat stuck open (engine runs cold, code P2181).",
+       "check": "A thermostat stuck shut shows as a fast climb from cold with cool radiators.",
+       "nodes": [
+        "cooling.pump/thermostat"
+       ],
+       "source": {
+        "kind": "general",
+        "note": "the stuck-shut symptom is general knowledge"
+       },
+       "pages": [
+        {
+         "page": 5368,
+         "label": "P2181: thermostat stuck open"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "clunk",
+     "title": "Clunk or knock over bumps",
+     "keywords": [
+      "clunk",
+      "knock",
+      "bump",
+      "rattle",
+      "rear",
+      "front",
+      "left",
+      "right",
+      "suspension",
+      "noise",
+      "thump"
+     ],
+     "candidates": [
+      {
+       "title": "Wheel bolts",
+       "why": "",
+       "check": "Before anything else: check every wheel bolt at 130 Nm (96 ft-lb) without loosening it first.",
+       "nodes": [
+        "rear-suspension.hubs/wheel-stud-lug-nut",
+        "rear-suspension.hubs"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         3070
+        ],
+        "note": "the retorque"
+       },
+       "pages": [
+        {
+         "page": 3971,
+         "label": "Removing and installing a wheel"
+        }
+       ]
+      },
+      {
+       "title": "Stabilizer (anti-roll bar) links",
+       "why": "The one suspension noise the manual itself acknowledges.",
+       "check": "Check the lock nuts on the links at the corner that knocks; for a noise complaint the manual has all four links replaced with the long-pin version.",
+       "nodes": [
+        "front-suspension.arms/stabilizer-link",
+        "rear-suspension.arms/stabilizer-link"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         4006,
+         4005
+        ]
+       },
+       "pages": [
+        {
+         "page": 4006,
+         "label": "Front stabilizer link"
+        },
+        {
+         "page": 4005,
+         "label": "Rear stabilizer link"
+        }
+       ]
+      },
+      {
+       "title": "Strut top mounts and dampers",
+       "why": "",
+       "check": "Bounce each corner and listen at the top mount; look for oil on the damper body.",
+       "nodes": [
+        "front-suspension.struts/strut-mount",
+        "rear-suspension.struts/strut-mount",
+        "front-suspension.struts/suspension-strut-shock-absorber",
+        "rear-suspension.struts/suspension-strut-shock-absorber"
+       ],
+       "source": {
+        "kind": "general"
+       },
+       "pages": [
+        {
+         "page": 3996,
+         "label": "Spring strut: removal and installation"
+        }
+       ]
+      },
+      {
+       "title": "Control arm bushings",
+       "why": "A common source of creaks and knocks on older cars.",
+       "check": "With the wheel off the ground, lever gently at each arm and watch the bushings for cracks or movement.",
+       "nodes": [
+        "front-suspension.arms/control-arm",
+        "rear-suspension.arms/control-arm"
+       ],
+       "source": {
+        "kind": "general"
+       },
+       "pages": [
+        {
+         "page": 4014,
+         "label": "Front control arm: removal and installation"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "top",
+     "title": "Convertible top will not latch, open or close",
+     "keywords": [
+      "top",
+      "roof",
+      "convertible",
+      "latch",
+      "close",
+      "open",
+      "stuck",
+      "slow",
+      "hood"
+     ],
+     "candidates": [
+      {
+       "title": "Front latch not catching",
+       "why": "The manual says that after a long time open the top may not latch on the first try.",
+       "check": "Close the top and help it by hand at the latch handhold so the pins and hook engage.",
+       "nodes": [
+        "body.top/convertible-top-latch"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         2679
+        ]
+       },
+       "pages": [
+        {
+         "page": 2679,
+         "label": "Convertible top: adjustment and latching"
+        }
+       ]
+      },
+      {
+       "title": "Microswitches and calibration",
+       "why": "The control unit needs every position switch to agree.",
+       "check": "Shop job: read the switch states and fault memory with the tester, then calibrate the top.",
+       "nodes": [
+        "body.top/convertible-top-position-sensor-switch",
+        "body.top/convertible-top-latch-position-switch-sensor",
+        "body.top/convertible-top-control-module"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         2677
+        ]
+       },
+       "pages": [
+        {
+         "page": 2677,
+         "label": "Convertible top: calibration"
+        }
+       ]
+      },
+      {
+       "title": "Hydraulic fluid low or the valve open",
+       "why": "",
+       "check": "Level at the cross-hair mark on the pump reservoir; the pump's hydraulic valve must be closed. Look for oil at both cylinders.",
+       "nodes": [
+        "body.top/convertible-top-pump",
+        "body.top/convertible-top-hydraulic-cylinder"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         3543
+        ],
+        "note": "the level check"
+       },
+       "pages": [
+        {
+         "page": 3543,
+         "label": "Convertible top pump"
+        },
+        {
+         "page": 3555,
+         "label": "Hydraulic cylinders"
+        }
+       ]
+      },
+      {
+       "title": "Latch drive cable or tension cables",
+       "why": "The manual has no failure text for these, only replacement.",
+       "check": "Watch the latch hook while someone presses the switch; the lock can be driven by hand with an Allen key.",
+       "nodes": [
+        "body.top/convertible-top-cable",
+        "body.top/convertible-top-motor"
+       ],
+       "source": {
+        "kind": "general"
+       },
+       "pages": [
+        {
+         "page": 3551,
+         "label": "Convertible top lock"
+        },
+        {
+         "page": 3550,
+         "label": "Drive cable"
+        }
+       ]
+      },
+      {
+       "title": "After the top was moved by hand",
+       "why": "An emergency operation disturbs the compartment-lid drive.",
+       "check": "The manual has the lid drive repaired and the top recalibrated afterwards.",
+       "nodes": [
+        "body.top/convertible-top-deck-lid"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         2682
+        ]
+       },
+       "pages": [
+        {
+         "page": 2682,
+         "label": "Repair after manual operation"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hard-start",
+     "title": "Long cranking or hard starting",
+     "keywords": [
+      "crank",
+      "start",
+      "starting",
+      "slow",
+      "long",
+      "starter"
+     ],
+     "candidates": [
+      {
+       "title": "Battery and its cables",
+       "why": "",
+       "check": "Open-circuit voltage 12.5 V or more after two hours' rest.",
+       "nodes": [
+        "electrical.battery/battery",
+        "electrical.battery/battery-cable"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         2257
+        ]
+       },
+       "pages": [
+        {
+         "page": 2257,
+         "label": "Checking the battery"
+        }
+       ]
+      },
+      {
+       "title": "Crankshaft position sensor",
+       "why": "",
+       "check": "Read the fault memory for crankshaft sensor codes (P0335, P0336).",
+       "nodes": [
+        "engine.management/crankshaft-position-sensor"
+       ],
+       "source": {
+        "kind": "general"
+       }
+      },
+      {
+       "title": "Fuel pressure",
+       "why": "",
+       "check": "Gauge on the fuel rail test port: 3.8 bar, plus or minus 0.2.",
+       "nodes": [
+        "fuel.delivery/fuel-pressure",
+        "fuel.tank/fuel-pump"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         4452
+        ]
+       },
+       "pages": [
+        {
+         "page": 4452,
+         "label": "Fuel pressure test"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "misfire",
+     "title": "Rough idle or misfire",
+     "keywords": [
+      "rough",
+      "idle",
+      "misfire",
+      "shake",
+      "stumble",
+      "hesitation",
+      "jerk",
+      "p0300"
+     ],
+     "candidates": [
+      {
+       "title": "Ignition coils",
+       "why": "Porsche bulletin: cracked coil housings corrode and misfire.",
+       "check": "Pull the coils and look for cracks in the housings; read the marking on each.",
+       "nodes": [
+        "engine.ignition/ignition-coil"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         3107
+        ]
+       },
+       "pages": [
+        {
+         "page": 3107,
+         "label": "Bulletin 58/12: cracked ignition coils"
+        },
+        {
+         "page": 4413,
+         "label": "Spark plug and coil removal"
+        }
+       ]
+      },
+      {
+       "title": "Spark plugs",
+       "why": "",
+       "check": "Pull one, read its date code and look at the electrode.",
+       "nodes": [
+        "engine.ignition/spark-plug"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         5194
+        ],
+        "note": "listed cause"
+       },
+       "pages": [
+        {
+         "page": 4412,
+         "label": "Spark plugs: removal and installation"
+        }
+       ]
+      },
+      {
+       "title": "Air leak: oil filler cap or crankcase ventilation",
+       "why": "",
+       "check": "Check the cap seats and seals; listen for a hiss at idle.",
+       "nodes": [
+        "engine.oil/engine-oil-filler-breather-cap",
+        "engine.oil/positive-crankcase-ventilation"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         5369
+        ],
+        "note": "listed cause"
+       }
+      },
+      {
+       "title": "Air-mass meter",
+       "why": "The manual has a specific check for jerking and rough running.",
+       "check": "Sensor voltage in the engine actual values, ignition on, engine off: under 1.1 V is good.",
+       "nodes": [
+        "intake-exhaust.intake/air-flow-meter-sensor"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         4444
+        ]
+       },
+       "pages": [
+        {
+         "page": 4444,
+         "label": "Checking the air-mass meter"
+        }
+       ]
+      },
+      {
+       "title": "Low battery voltage",
+       "why": "",
+       "check": "Battery voltage first, before chasing codes.",
+       "nodes": [
+        "electrical.battery/battery"
+       ],
+       "source": {
+        "kind": "general"
+       }
+      },
+      {
+       "title": "Injectors",
+       "why": "",
+       "check": "The misfire chart lists the injector when one cylinder misfires.",
+       "nodes": [
+        "fuel.delivery/fuel-injector"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         5194
+        ]
+       },
+       "pages": [
+        {
+         "page": 5194,
+         "label": "Misfire chart: listed causes"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "smoke",
+     "title": "Blue or white smoke at start-up",
+     "keywords": [
+      "smoke",
+      "blue",
+      "white",
+      "startup",
+      "start-up",
+      "exhaust"
+     ],
+     "candidates": [
+      {
+       "title": "Oil level too high",
+       "why": "The manual's only listed cause of blue smoke.",
+       "check": "Measure the level; if above MAX, drain to MAX and wipe out the intake manifold.",
+       "nodes": [
+        "engine.oil/engine-oil"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         1949
+        ]
+       },
+       "pages": [
+        {
+         "page": 1949,
+         "label": "Blue smoke"
+        }
+       ]
+      },
+      {
+       "title": "Air-oil separator",
+       "why": "A failed separator pulls oil into the intake: heavy smoke at start-up.",
+       "check": "Oil filler cap hard to lift at idle, or a howl from the engine, point at it. The manual has no test.",
+       "nodes": [
+        "engine.oil/oil-separator"
+       ],
+       "source": {
+        "kind": "general"
+       },
+       "pages": [
+        {
+         "page": 2072,
+         "label": "Air-oil separator: removal"
+        }
+       ]
+      },
+      {
+       "title": "Valve stem seals or bore wear",
+       "why": "",
+       "check": "A brief puff after standing suggests seals; smoke under load suggests rings and bores.",
+       "nodes": [
+        "engine.heads/valve-guide-seal",
+        "engine.block/cylinder-block-assembly"
+       ],
+       "source": {
+        "kind": "general"
+       }
+      },
+      {
+       "title": "Coolant in a cylinder (white, sweet-smelling)",
+       "why": "Would come with coolant loss.",
+       "check": "Check the coolant level and for mayonnaise under the oil cap.",
+       "nodes": [
+        "engine.heads/cylinder-head-gasket",
+        "cooling.circuit/coolant"
+       ],
+       "source": {
+        "kind": "general"
+       }
+      }
+     ]
+    },
+    {
+     "id": "battery-flat",
+     "title": "Battery goes flat when parked",
+     "keywords": [
+      "battery",
+      "flat",
+      "dead",
+      "drain",
+      "parasitic",
+      "draw",
+      "voltage"
+     ],
+     "candidates": [
+      {
+       "title": "Parked current too high",
+       "why": "",
+       "check": "Ammeter in the ground path, wait at least 60 minutes: about 20 mA at most. Then pull the permanently live fuses one by one.",
+       "nodes": [
+        "electrical.battery/battery",
+        "electrical.power/fuse-block"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         2288
+        ]
+       },
+       "pages": [
+        {
+         "page": 2288,
+         "label": "Measuring closed-circuit current"
+        }
+       ]
+      },
+      {
+       "title": "Battery itself",
+       "why": "",
+       "check": "Open-circuit voltage 12.5 V or more after two hours' rest; load test.",
+       "nodes": [
+        "electrical.battery/battery"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         2257
+        ]
+       },
+       "pages": [
+        {
+         "page": 2257,
+         "label": "Checking the battery"
+        }
+       ]
+      },
+      {
+       "title": "Charging system",
+       "why": "",
+       "check": "Charging voltage at the battery with the engine running.",
+       "nodes": [
+        "electrical.battery/charging-system",
+        "electrical.battery/alternator"
+       ],
+       "source": {
+        "kind": "general"
+       }
+      }
+     ]
+    },
+    {
+     "id": "brake-squeal",
+     "title": "Brake squeal",
+     "keywords": [
+      "brake",
+      "squeal",
+      "squeak",
+      "noise"
+     ],
+     "candidates": [
+      {
+       "title": "Pads and their damping plates",
+       "why": "The manual calls occasional squeal normal for these brakes.",
+       "check": "For a real complaint: new pads with new damping plates on clean, grease-free surfaces.",
+       "nodes": [
+        "brakes.discs/brake-pad"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         2247
+        ]
+       },
+       "pages": [
+        {
+         "page": 2247,
+         "label": "Brake noise"
+        },
+        {
+         "page": 4233,
+         "label": "Front pads: removal and installation"
+        }
+       ]
+      },
+      {
+       "title": "Pad and disc wear",
+       "why": "",
+       "check": "Pads at least 2 mm; discs free of lips and cracks.",
+       "nodes": [
+        "brakes.discs/brake-pad",
+        "brakes.discs/brake-rotor-disc"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         4227,
+         4212
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "soft-pedal",
+     "title": "Soft or long brake pedal",
+     "keywords": [
+      "brake",
+      "pedal",
+      "soft",
+      "spongy",
+      "long",
+      "travel"
+     ],
+     "candidates": [
+      {
+       "title": "Air in the brake hydraulics",
+       "why": "",
+       "check": "Bleed again with the pedal pumped hard and released slowly; both bleeders on each caliper, outer first.",
+       "nodes": [
+        "brakes.hydraulics/brake-bleeding",
+        "brakes.hydraulics/brake-fluid"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         4210
+        ]
+       },
+       "pages": [
+        {
+         "page": 4210,
+         "label": "Bleeding the brakes"
+        }
+       ]
+      },
+      {
+       "title": "Fluid level or a leak",
+       "why": "",
+       "check": "Level between MIN and MAX; look at each caliper and hose.",
+       "nodes": [
+        "brakes.hydraulics/brake-fluid-reservoir",
+        "brakes.hydraulics/brake-hose-line"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         4207
+        ]
+       }
+      },
+      {
+       "title": "Brake booster vacuum",
+       "why": "",
+       "check": "Hard pedal with poor assist points at vacuum; check the line and that the booster holds vacuum.",
+       "nodes": [
+        "brakes.hydraulics/vacuum-brake-booster",
+        "brakes.hydraulics/booster-hose"
+       ],
+       "source": {
+        "kind": "general"
+       }
+      }
+     ]
+    },
+    {
+     "id": "steering",
+     "title": "Steering whine, groan or heavy steering",
+     "keywords": [
+      "steering",
+      "whine",
+      "groan",
+      "heavy",
+      "power",
+      "grunt"
+     ],
+     "candidates": [
+      {
+       "title": "Power steering fluid low or aerated",
+       "why": "The manual: grunting at full lock or foam in the reservoir means low fluid or air.",
+       "check": "Level at the cold mark; look for foam.",
+       "nodes": [
+        "front-suspension.steering/power-steering-fluid",
+        "front-suspension.steering/power-steering-fluid-reservoir"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         2348
+        ]
+       },
+       "pages": [
+        {
+         "page": 2348,
+         "label": "Power steering checks"
+        },
+        {
+         "page": 4037,
+         "label": "Power steering fluid level"
+        }
+       ]
+      },
+      {
+       "title": "Leaking lines",
+       "why": "Leaks run the pump dry and damage it.",
+       "check": "Engine idling, hold full lock for no more than 10 seconds and look along every pipe joint.",
+       "nodes": [
+        "front-suspension.steering/power-steering-line-hose"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         2348
+        ]
+       }
+      },
+      {
+       "title": "Pump or belt",
+       "why": "",
+       "check": "Belt condition; pump pulley for noise.",
+       "nodes": [
+        "front-suspension.steering/power-steering-pump",
+        "engine.accessory/drive-belt"
+       ],
+       "source": {
+        "kind": "general"
+       }
+      }
+     ]
+    },
+    {
+     "id": "ac",
+     "title": "A/C not cooling",
+     "keywords": [
+      "ac",
+      "a/c",
+      "air",
+      "conditioning",
+      "cold",
+      "cooling",
+      "warm",
+      "climate"
+     ],
+     "candidates": [
+      {
+       "title": "Refrigerant charge or a leak",
+       "why": "",
+       "check": "Performance test: centre vent temperature must reach the chart value within 5 minutes at 2,000 rpm, recirculation, maximum cooling, blower on 4.",
+       "nodes": [
+        "hvac.refrigerant/refrigerant",
+        "hvac.refrigerant/compressor-hvac"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         2447
+        ]
+       },
+       "pages": [
+        {
+         "page": 2447,
+         "label": "A/C performance test"
+        },
+        {
+         "page": 2438,
+         "label": "A/C troubleshooting"
+        }
+       ]
+      },
+      {
+       "title": "Condensers blocked",
+       "why": "They sit in front of the radiators and catch the same debris.",
+       "check": "Clear leaves and dirt from the front corners.",
+       "nodes": [
+        "hvac.refrigerant/condenser-hvac"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         1979
+        ]
+       }
+      },
+      {
+       "title": "Flap insulation or evaporator housing",
+       "why": "",
+       "check": "Black foam at the vents means the flap insulation is breaking up.",
+       "nodes": [
+        "hvac.unit/housing-assembly-hvac"
+       ],
+       "source": {
+        "kind": "general"
+       }
+      }
+     ]
+    },
+    {
+     "id": "window",
+     "title": "Door window does not drop, or the regulator is noisy",
+     "keywords": [
+      "window",
+      "regulator",
+      "drop",
+      "index",
+      "door",
+      "glass",
+      "grind",
+      "rattle"
+     ],
+     "candidates": [
+      {
+       "title": "End positions lost",
+       "why": "Happens after the battery or a connector has been disconnected.",
+       "check": "Doors closed: close the window fully and press close again, open fully and press open again.",
+       "nodes": [
+        "body.glass/front-door-window-motor"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         2260
+        ]
+       },
+       "pages": [
+        {
+         "page": 2260,
+         "label": "After disconnecting the battery"
+        }
+       ]
+      },
+      {
+       "title": "Door handle microswitch",
+       "why": "The window drops when the handle switch tells it to.",
+       "check": "Pull the handle and watch whether the glass lowers.",
+       "nodes": [
+        "body.doors/front-door-exterior-handle"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         3291
+        ]
+       }
+      },
+      {
+       "title": "Regulator or motor",
+       "why": "",
+       "check": "Listen for grinding with the door panel off.",
+       "nodes": [
+        "body.glass/front-door-window-regulator",
+        "body.glass/quarter-window-regulator"
+       ],
+       "source": {
+        "kind": "general"
+       },
+       "pages": [
+        {
+         "page": 3289,
+         "label": "Door window regulator: removal"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "airbag",
+     "title": "Airbag warning light",
+     "keywords": [
+      "airbag",
+      "srs",
+      "light",
+      "warning"
+     ],
+     "candidates": [
+      {
+       "title": "Low voltage",
+       "why": "",
+       "check": "Battery voltage first; then have the code read.",
+       "nodes": [
+        "electrical.battery/battery"
+       ],
+       "source": {
+        "kind": "general"
+       }
+      },
+      {
+       "title": "Stored fault after battery work",
+       "why": "Disconnecting the battery too soon after ignition-off stores a fault.",
+       "check": "The manual: it clears when the key is removed.",
+       "nodes": [
+        "interior.restraints/air-bag-control-module"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         2260
+        ]
+       }
+      },
+      {
+       "title": "Wiring harness, not the control unit",
+       "why": "Porsche bulletin: do not replace the control unit on the listed codes.",
+       "check": "Shop job: guided fault finding on the tester.",
+       "nodes": [
+        "interior.restraints/air-bag-harness",
+        "interior.restraints/air-bag-systems"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         3113
+        ]
+       },
+       "pages": [
+        {
+         "page": 3113,
+         "label": "Bulletin: airbag warning light"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "water",
+     "title": "Water in the cabin or footwell",
+     "keywords": [
+      "water",
+      "wet",
+      "leak",
+      "footwell",
+      "carpet",
+      "drain",
+      "damp"
+     ],
+     "candidates": [
+      {
+       "title": "Convertible top drains",
+       "why": "",
+       "check": "Pour a little water into each drain channel and check it runs out under the car. The manual has no cleaning procedure, only a caution to use light air pressure.",
+       "nodes": [
+        "body.top/convertible-top"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         2756
+        ],
+        "note": "the caution only"
+       }
+      },
+      {
+       "title": "Front drains under the battery cover",
+       "why": "",
+       "check": "Clear leaves from the plenum either side of the battery.",
+       "nodes": [
+        "hvac.unit/cabin-air-filter-purifier"
+       ],
+       "source": {
+        "kind": "general"
+       }
+      },
+      {
+       "title": "A/C condensate drain",
+       "why": "",
+       "check": "A wet passenger footwell with the A/C on points here.",
+       "nodes": [
+        "hvac.unit/housing-assembly-hvac"
+       ],
+       "source": {
+        "kind": "general"
+       }
+      },
+      {
+       "title": "Door and top seals",
+       "why": "",
+       "check": "Look for a pinched or displaced seal; flocked seals are cleaned with water only, never greased.",
+       "nodes": [
+        "body.top/convertible-top-weatherstrip",
+        "body.doors/front-door-weatherstrip"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         3563
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "vibration",
+     "title": "Vibration at speed or under braking",
+     "keywords": [
+      "vibration",
+      "shake",
+      "wobble",
+      "steering",
+      "wheel",
+      "braking",
+      "shudder",
+      "thump"
+     ],
+     "candidates": [
+      {
+       "title": "Wheel bolts",
+       "why": "",
+       "check": "Check every wheel bolt at 130 Nm first.",
+       "nodes": [
+        "rear-suspension.hubs/wheel-stud-lug-nut",
+        "rear-suspension.hubs"
+       ],
+       "source": {
+        "kind": "general"
+       },
+       "pages": [
+        {
+         "page": 3971,
+         "label": "Removing and installing a wheel"
+        }
+       ]
+      },
+      {
+       "title": "Wheel balance and runout",
+       "why": "The manual names imbalance as the cause of vibration and steering shake.",
+       "check": "Rebalance; runout at most 1.25 mm with tire.",
+       "nodes": [
+        "front-suspension.hubs/wheels",
+        "rear-suspension.hubs/wheels",
+        "front-suspension.hubs/tires"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         1850,
+         3969
+        ]
+       },
+       "pages": [
+        {
+         "page": 1850,
+         "label": "Wheels and tires: balancing"
+        }
+       ]
+      },
+      {
+       "title": "Brake discs",
+       "why": "Under braking only.",
+       "check": "Disc runout at most 0.06 mm, hub 0.03 mm.",
+       "nodes": [
+        "brakes.discs/brake-rotor-disc"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         4213
+        ]
+       },
+       "pages": [
+        {
+         "page": 4213,
+         "label": "Measuring brake discs"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "exhaust-rattle",
+     "title": "Exhaust rattle or drone",
+     "keywords": [
+      "exhaust",
+      "rattle",
+      "drone",
+      "buzz",
+      "muffler",
+      "tailpipe"
+     ],
+     "candidates": [
+      {
+       "title": "Tailpipe touching the bumper",
+       "why": "",
+       "check": "Look for rub marks on the tips and bumper cut-outs.",
+       "nodes": [
+        "intake-exhaust.exhaust/exhaust-pipe",
+        "engine.mounts/engine-mount"
+       ],
+       "source": {
+        "kind": "general"
+       }
+      },
+      {
+       "title": "Heat shields and mounts",
+       "why": "",
+       "check": "Tap along the system cold and listen.",
+       "nodes": [
+        "intake-exhaust.exhaust/exhaust-system",
+        "intake-exhaust.exhaust/catalytic-converter"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         1870
+        ],
+        "note": "scheduled inspection only"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lean",
+     "title": "Check-engine light with lean codes (P2187, P2189)",
+     "keywords": [
+      "lean",
+      "check",
+      "engine",
+      "light",
+      "cel",
+      "p2187",
+      "p2189",
+      "mixture",
+      "adaptation"
+     ],
+     "candidates": [
+      {
+       "title": "Oil filler cap",
+       "why": "",
+       "check": "Reseat the cap; check its seal.",
+       "nodes": [
+        "engine.oil/engine-oil-filler-breather-cap"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         5369
+        ],
+        "note": "listed cause"
+       },
+       "pages": [
+        {
+         "page": 5369,
+         "label": "P2187 chart"
+        }
+       ]
+      },
+      {
+       "title": "Crankcase ventilation and air-oil separator",
+       "why": "A leak here is unmetered air.",
+       "check": "Check the ventilation lines are attached.",
+       "nodes": [
+        "engine.oil/positive-crankcase-ventilation",
+        "engine.oil/oil-separator"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         5369,
+         2071
+        ]
+       }
+      },
+      {
+       "title": "Air-mass meter",
+       "why": "",
+       "check": "Sensor voltage under 1.1 V, ignition on, engine off.",
+       "nodes": [
+        "intake-exhaust.intake/air-flow-meter-sensor"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         4444
+        ]
+       }
+      },
+      {
+       "title": "Fuel pressure",
+       "why": "",
+       "check": "3.8 bar, plus or minus 0.2, at the rail.",
+       "nodes": [
+        "fuel.delivery/fuel-pressure",
+        "fuel.delivery/fuel-pressure-regulator"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         4452
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "psm",
+     "title": "PSM or PASM warning light",
+     "keywords": [
+      "psm",
+      "pasm",
+      "abs",
+      "warning",
+      "light",
+      "stability",
+      "damper"
+     ],
+     "candidates": [
+      {
+       "title": "Steering-angle sensor after battery work",
+       "why": "Needs re-initialising after the battery has been disconnected.",
+       "check": "Drive straight above walking pace; the light should go out.",
+       "nodes": [
+        "front-suspension.steering/steering-angle-sensor"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         2260
+        ]
+       }
+      },
+      {
+       "title": "Wheel-speed sensors",
+       "why": "",
+       "check": "Shop job: fault memory, then the sensor checks.",
+       "nodes": [
+        "brakes.psm/wheel-speed-sensor"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         2223
+        ]
+       },
+       "pages": [
+        {
+         "page": 2223,
+         "label": "PSM diagnosis"
+        }
+       ]
+      },
+      {
+       "title": "Low voltage",
+       "why": "",
+       "check": "Battery voltage first.",
+       "nodes": [
+        "electrical.battery/battery"
+       ],
+       "source": {
+        "kind": "general"
+       }
+      },
+      {
+       "title": "PASM damper cable",
+       "why": "The manual warns that a crushed cable at the damper stops PASM working.",
+       "check": "Look at the cable where it leaves each damper's piston rod.",
+       "nodes": [
+        "front-suspension.struts/suspension-strut-shock-absorber",
+        "front-suspension.pasm/suspension-control-module"
+       ],
+       "source": {
+        "kind": "manual",
+        "pages": [
+         3997
+        ]
+       }
+      }
+     ]
+    }
+  ],
+  "weakPoints": [
+    {
+     "id": "ims",
+     "title": "Intermediate shaft (IMS) bearing",
+     "severity": 3,
+     "nodes": [
+      "engine.ims/auxiliary-shaft",
+      "engine.ims/auxiliary-shaft-cover"
+     ],
+     "shapes": [
+      "engine.ims.cover"
+     ],
+     "source": {
+      "kind": "general"
+     },
+     "what": "The bearing that carries the flywheel end of the intermediate shaft can fail and take the engine with it.",
+     "signs": "Metal or plastic debris in the oil filter, an oil leak at the bearing cover, a rattle from the back of the engine. Often little warning.",
+     "manualSays": "Nothing about failures. It documents two bearing-cover designs, split at engine number 685 09 790, without giving a reason (p. 4762).",
+     "checkPages": [
+      {
+       "page": 4762,
+       "label": "IMS bearing cover: removal and installation"
+      },
+      {
+       "page": 4700,
+       "label": "Bearing cover sealing ring"
+      }
+     ]
+    },
+    {
+     "id": "scoring",
+     "title": "Cylinder bore scoring",
+     "severity": 3,
+     "nodes": [
+      "engine.block/cylinder-block-assembly",
+      "engine.block/piston"
+     ],
+     "shapes": [
+      "engine.crankcase"
+     ],
+     "source": {
+      "kind": "general"
+     },
+     "what": "The piston skirt wears through the cylinder coating, usually on one bank first.",
+     "signs": "Rising oil consumption, one tailpipe sootier than the other, a tick or knock when warm.",
+     "manualSays": "Nothing. The words 'oil consumption' do not occur in the manual, and blue smoke is put down to overfilling only (p. 1949).",
+     "checkPages": [
+      {
+       "page": 1949,
+       "label": "Blue smoke"
+      },
+      {
+       "page": 4413,
+       "label": "Spark plug removal (borescope access)"
+      }
+     ]
+    },
+    {
+     "id": "pump",
+     "title": "Water pump",
+     "severity": 3,
+     "nodes": [
+      "cooling.pump/water-pump"
+     ],
+     "source": {
+      "kind": "manual",
+      "pages": [
+       3130
+      ]
+     },
+     "what": "Seal leaks, bearing wear and, on old pumps, a plastic impeller that can shed blades into the cooling passages.",
+     "signs": "Wet drops at the pump, play or noise at the pulley, creeping temperature.",
+     "manualSays": "Bulletin 7/07: pumps were being replaced needlessly. Dry residue is normal; a wet housing with drops means replace. Nothing on bearings or impellers (general knowledge).",
+     "checkPages": [
+      {
+       "page": 3130,
+       "label": "Bulletin 7/07: coolant pump criteria"
+      },
+      {
+       "page": 4624,
+       "label": "Water pump: removal and installation"
+      }
+     ]
+    },
+    {
+     "id": "rms",
+     "title": "Rear main seal",
+     "severity": 2,
+     "nodes": [
+      "engine.block/rear-crankshaft-main-bearing-seal"
+     ],
+     "source": {
+      "kind": "manual",
+      "pages": [
+       4694,
+       4695,
+       4696
+      ]
+     },
+     "what": "Oil leak at the crankshaft seal behind the flywheel. Gearbox out to fix.",
+     "signs": "Oil at the joint between engine and gearbox.",
+     "manualSays": "Not called a common leak, but the procedure has a mandrel check of the crankcase bore before a new seal goes in (if the mandrel will not enter, the engine is condemned), a deeper seat for the new seal and a PTFE seal fitted dry.",
+     "checkPages": [
+      {
+       "page": 4696,
+       "label": "Crankshaft seal, flywheel side"
+      },
+      {
+       "page": 4695,
+       "label": "Installation and mandrel check"
+      }
+     ]
+    },
+    {
+     "id": "aos",
+     "title": "Air-oil separator",
+     "severity": 2,
+     "nodes": [
+      "engine.oil/oil-separator"
+     ],
+     "source": {
+      "kind": "general"
+     },
+     "what": "The diaphragm fails and the engine draws oil into the intake.",
+     "signs": "Thick smoke at start-up, a howl or whistle at idle, an oil filler cap that is hard to lift with the engine running, lean codes.",
+     "manualSays": "Removal only (p. 2072). A crankcase ventilation leak is listed as a cause of mixture faults (p. 5369).",
+     "checkPages": [
+      {
+       "page": 2072,
+       "label": "Air-oil separator: removal and installation"
+      },
+      {
+       "page": 5369,
+       "label": "P2187 chart"
+      }
+     ]
+    },
+    {
+     "id": "tank",
+     "title": "Coolant expansion tank, cap and bleeder valve",
+     "severity": 2,
+     "nodes": [
+      "cooling.circuit/coolant-reservoir",
+      "cooling.circuit/radiator-cap"
+     ],
+     "source": {
+      "kind": "general"
+     },
+     "what": "The plastic tank cracks with age and heat; the cap and bleeder valve seep.",
+     "signs": "Coolant smell after a drive, crust around the tank, falling level, steam.",
+     "manualSays": "A generic pressure test only (p. 1979).",
+     "checkPages": [
+      {
+       "page": 1979,
+       "label": "Cooling system pressure test"
+      },
+      {
+       "page": 4643,
+       "label": "Coolant reservoir: removal"
+      }
+     ]
+    },
+    {
+     "id": "radiators",
+     "title": "Front radiators and condensers",
+     "severity": 2,
+     "nodes": [
+      "cooling.radiators/radiator",
+      "hvac.refrigerant/condenser-hvac"
+     ],
+     "source": {
+      "kind": "manual",
+      "pages": [
+       1979,
+       1980,
+       1982
+      ]
+     },
+     "what": "Leaves and grit pack between condenser and radiator in the front corners, block airflow and hold moisture against the cores.",
+     "signs": "Debris visible through the bumper openings, rising temperatures, weak A/C; later, leaks at corroded cores.",
+     "manualSays": "Debris is covered: inspect at every service and clean with a vacuum, never a steam cleaner. Corrosion is not mentioned (general knowledge).",
+     "checkPages": [
+      {
+       "page": 1982,
+       "label": "Cleaning the cooling air guides"
+      },
+      {
+       "page": 1979,
+       "label": "Cooling system inspection"
+      }
+     ]
+    },
+    {
+     "id": "top",
+     "title": "Convertible top hydraulics, cables and latch",
+     "severity": 2,
+     "nodes": [
+      "body.top/convertible-top-hydraulic-cylinder",
+      "body.top/convertible-top-pump",
+      "body.top/convertible-top-latch",
+      "body.top/convertible-top-cable",
+      "body.top/convertible-top-position-sensor-switch"
+     ],
+     "source": {
+      "kind": "manual",
+      "pages": [
+       2679,
+       2677
+      ]
+     },
+     "what": "Hydraulic cylinders leak, drive and tension cables stretch or break, microswitches drift.",
+     "signs": "Slow or uneven movement, the top stopping part-way, hydraulic oil at the rear side trim, a front latch that will not catch.",
+     "manualSays": "Covers a latch that will not engage after long storage open, and microswitch checks before calibration. Silent on cylinder leaks and cable failures (general knowledge); it treats the hydraulics as sealed for life.",
+     "checkPages": [
+      {
+       "page": 2679,
+       "label": "Top adjustment and latching"
+      },
+      {
+       "page": 3543,
+       "label": "Convertible top pump and fluid level"
+      },
+      {
+       "page": 3555,
+       "label": "Hydraulic cylinders"
+      }
+     ]
+    },
+    {
+     "id": "ps-lines",
+     "title": "Power steering lines",
+     "severity": 2,
+     "nodes": [
+      "front-suspension.steering/power-steering-line-hose",
+      "front-suspension.steering/power-steering-pump"
+     ],
+     "source": {
+      "kind": "manual",
+      "pages": [
+       2348
+      ]
+     },
+     "what": "The lines run the length of the car and leak at their joints; a pump run low on fluid is damaged.",
+     "signs": "Grunting at full lock, foam in the reservoir, fluid on the undertrays.",
+     "manualSays": "Leaks damage the pump; grunting or foam means low fluid or air; check every joint at full lock for no more than 10 seconds.",
+     "checkPages": [
+      {
+       "page": 2348,
+       "label": "Power steering checks"
+      },
+      {
+       "page": 4037,
+       "label": "Fluid level"
+      }
+     ]
+    },
+    {
+     "id": "pipes",
+     "title": "Coolant pipes and hoses",
+     "severity": 2,
+     "nodes": [
+      "cooling.circuit/radiator-hose",
+      "cooling.circuit"
+     ],
+     "shapes": [
+      "cooling.pipe.left",
+      "cooling.pipe.right"
+     ],
+     "source": {
+      "kind": "general"
+     },
+     "what": "Long pipes carry coolant between the rear engine and the front radiators; hoses and quick connectors age.",
+     "signs": "Coolant drips under the sills or front corners, crust at hose joints.",
+     "manualSays": "Generic leak check after pressurising the system (p. 1979).",
+     "checkPages": [
+      {
+       "page": 1979,
+       "label": "Cooling system inspection"
+      }
+     ]
+    },
+    {
+     "id": "coils",
+     "title": "Ignition coils",
+     "severity": 1,
+     "nodes": [
+      "engine.ignition/ignition-coil"
+     ],
+     "source": {
+      "kind": "manual",
+      "pages": [
+       3107,
+       5194
+      ]
+     },
+     "what": "The coil housings crack from heat, let in moisture and corrode.",
+     "signs": "Rough running, misfire codes on single cylinders, visible cracks.",
+     "manualSays": "Bulletin 58/12 describes exactly this, names the affected part numbers and has revised coils fitted.",
+     "checkPages": [
+      {
+       "page": 3107,
+       "label": "Bulletin 58/12: cracked coil housings"
+      },
+      {
+       "page": 4413,
+       "label": "Coil and plug removal"
+      }
+     ]
+    },
+    {
+     "id": "thermostat",
+     "title": "Thermostat",
+     "severity": 1,
+     "nodes": [
+      "cooling.pump/thermostat"
+     ],
+     "source": {
+      "kind": "manual",
+      "pages": [
+       5368
+      ]
+     },
+     "what": "Sticks open with age, so the engine runs cool.",
+     "signs": "Slow warm-up, low temperature on the motorway, fault code P2181.",
+     "manualSays": "Only as a fault code: P2181, thermostat stuck open.",
+     "checkPages": [
+      {
+       "page": 5368,
+       "label": "P2181 chart"
+      },
+      {
+       "page": 1951,
+       "label": "Thermostat on the 3.6/3.8 engine"
+      }
+     ]
+    },
+    {
+     "id": "covers",
+     "title": "Valve cover and spark plug tube seals",
+     "severity": 1,
+     "nodes": [
+      "engine.heads/valve-cover-gasket",
+      "engine.heads/valve-cover"
+     ],
+     "shapes": [
+      "engine.bank1",
+      "engine.bank2"
+     ],
+     "source": {
+      "kind": "general"
+     },
+     "what": "Oil weeps from the cover joint or into the plug recesses.",
+     "signs": "Oil on the underside of the heads, oily coil boots.",
+     "manualSays": "Procedures only: the cover is sealed with sealant and the plug-recess seals are renewed each time (p. 4734).",
+     "checkPages": [
+      {
+       "page": 4734,
+       "label": "Cylinder head cover: installation"
+      }
+     ]
+    },
+    {
+     "id": "arms",
+     "title": "Front control arms",
+     "severity": 1,
+     "nodes": [
+      "front-suspension.arms/control-arm"
+     ],
+     "source": {
+      "kind": "general"
+     },
+     "what": "Bushings and ball joints wear and creak or knock.",
+     "signs": "Creak over driveways, a knock over sharp bumps, vague steering.",
+     "manualSays": "Removal only. The one suspension noise the manual acknowledges is the stabilizer links (p. 4006).",
+     "checkPages": [
+      {
+       "page": 4014,
+       "label": "Front control arm: removal and installation"
+      },
+      {
+       "page": 4006,
+       "label": "Stabilizer link noise"
+      }
+     ]
+    }
+  ],
+  "dtcParts": [
+    {"re": "oxygen sensor|o2 sensor", "label": "oxygen sensor", "nodes": ["intake-exhaust.emissions/oxygen-sensor"]},
+    {"re": "injection valve", "label": "injector", "nodes": ["fuel.delivery/fuel-injector"], "shapes": ["fuel.rail.left", "fuel.rail.right"]},
+    {"re": "mass air flow", "label": "air-mass meter", "nodes": ["intake-exhaust.intake/air-flow-meter-sensor"]},
+    {"re": "throttle valve|idle speed control", "label": "throttle unit", "nodes": ["intake-exhaust.intake/throttle-body"]},
+    {
+     "re": "solenoid hydraulic valve|camshaft adjust|camshaft timing|relation to intake camshaft",
+     "label": "camshaft adjustment",
+     "nodes": [
+      "engine.heads/variable-valve-timing-solenoid",
+      "engine.heads/variable-valve-timing-actuator"
+     ],
+     "shapes": [
+      "engine.bank1",
+      "engine.bank2"
+     ]
+    },
+    {"re": "valve lift", "label": "valve lift control", "nodes": ["engine.heads/variable-valve-timing-actuator", "engine.heads/lifter-lash-adjuster"], "shapes": ["engine.bank1", "engine.bank2"]},
+    {"re": "ignition coil", "label": "ignition coil", "nodes": ["engine.ignition/ignition-coil"], "shapes": ["engine.coils1", "engine.coils2"]},
+    {"re": "spark plug", "label": "spark plug", "nodes": ["engine.ignition/spark-plug"], "shapes": ["engine.coils1", "engine.coils2"]},
+    {"re": "crankshaft sensor", "label": "crankshaft sensor", "nodes": ["engine.management/crankshaft-position-sensor"]},
+    {"re": "camshaft sensor|hall send|hall sensor", "label": "camshaft sensor", "nodes": ["engine.management/camshaft-position-sensor"]},
+    {"re": "coolant temperature sensor", "label": "coolant temperature sensor", "nodes": ["cooling.sensors/coolant-temperature-sensor-switch-for-computer"]},
+    {"re": "oil temperature sensor", "label": "oil temperature sensor", "nodes": ["engine.oil/oil-temperature-sensor-for-ecm"]},
+    {"re": "oil pressure switch", "label": "oil pressure switch", "nodes": ["engine.oil/oil-pressure-sensor"]},
+    {"re": "secondary.air", "label": "secondary air", "nodes": ["intake-exhaust.emissions/air-injection-pump", "intake-exhaust.emissions/air-injection-check-valve"]},
+    {"re": "tank vent", "label": "tank vent valve", "nodes": ["fuel.evap/canister-purge-control-valve"]},
+    {"re": "dmtl|tank leakage|leakage in fuel tank", "label": "tank leak diagnosis", "nodes": ["fuel.general/leak-detection-pump", "fuel.tank/fuel-filler-cap"]},
+    {"re": "catalytic conver", "label": "catalytic converter", "nodes": ["intake-exhaust.exhaust/catalytic-converter"]},
+    {"re": "exhaust system", "label": "exhaust", "nodes": ["intake-exhaust.exhaust/exhaust-system"]},
+    {"re": "thermostat", "label": "thermostat", "nodes": ["cooling.pump/thermostat"]},
+    {"re": "intake air temperature", "label": "intake air temperature sensor", "nodes": ["intake-exhaust.intake/air-temperature-sensor-ambient-intake"]},
+    {"re": "fuel pressure", "label": "fuel pressure", "nodes": ["fuel.delivery/fuel-pressure-regulator", "fuel.tank/fuel-pump"]},
+    {"re": "tuning flap|distributor pipe flap", "label": "intake flap valve", "nodes": ["intake-exhaust.general/variable-induction-control-valve", "engine.intake/intake-manifold"]},
+    {"re": "air cleaner flap|air cleaner blocked", "label": "air cleaner", "nodes": ["intake-exhaust.intake/air-cleaner-housing"]},
+    {"re": "crankcase ventilation|oil filler cap", "label": "crankcase ventilation", "nodes": ["engine.oil/positive-crankcase-ventilation", "engine.oil/engine-oil-filler-breather-cap"]},
+    {"re": "knock sensor", "label": "knock sensor", "nodes": ["engine.ignition/knock-sensor"]},
+    {"re": "wheel speed sensor", "label": "wheel-speed sensor", "nodes": ["brakes.psm/wheel-speed-sensor"]},
+    {"re": "psm control", "label": "PSM control unit", "nodes": ["brakes.psm/electronic-brake-control-module"]},
+    {"re": "instrument cluster", "label": "instrument cluster", "nodes": ["interior.dash/instrument-cluster-carrier"]},
+    {"re": "steering wheel electronics", "label": "steering column module", "nodes": ["front-suspension.steering/steering-column-control-module"]},
+    {"re": "accelerator pedal|pedal sensor", "label": "accelerator pedal sensor", "nodes": ["interior.dash/accelerator-pedal-position-sensor"]},
+    {"re": "can drive|can convenience", "label": "data bus", "nodes": ["electrical.control/information-bus"], "last": true},
+    {"re": "power supply|vehicle voltage|terminal 30", "label": "supply voltage", "nodes": ["electrical.battery/battery"], "last": true},
+    {"re": "dme control module", "label": "engine control unit", "nodes": ["electrical.control/engine-control-module"], "last": true}
+  ]
+}

@@ -1,0 +1,11 @@
+Model Information:
+* title:	2011 Porsche 911 Speedster (997-2)
+* source:	https://sketchfab.com/3d-models/2011-porsche-911-speedster-997-2-e8a72dded43d4e67b470db16b9ebdc92
+* author:	Ddiaz Design (https://sketchfab.com/ddiaz-design)
+
+Model License:
+* license type:	CC-BY-NC-SA-4.0 (http://creativecommons.org/licenses/by-nc-sa/4.0/)
+* requirements:	Author must be credited. No commercial use. Modified versions must have the same license.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "2011 Porsche 911 Speedster (997-2)" (https://sketchfab.com/3d-models/2011-porsche-911-speedster-997-2-e8a72dded43d4e67b470db16b9ebdc92) by Ddiaz Design (https://sketchfab.com/ddiaz-design) licensed under CC-BY-NC-SA-4.0 (http://creativecommons.org/licenses/by-nc-sa/4.0/)

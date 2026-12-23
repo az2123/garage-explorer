@@ -1,0 +1,93 @@
+{
+  "about": "Shapes only this car has. The app draws plain generic versions when a table is missing. The door, headlight and tail-light tables were measured on the 997.2 Speedster model used as the body shell (see vehicle.bodyModel in physical_map.json for its credit and licence).",
+  "licence": "CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/), not the MIT licence of the code: values in this file were measured from, or fitted to, the 3D model \"2011 Porsche 911 Speedster (997-2)\" by Ddiaz Design (https://sketchfab.com/ddiaz-design). The credit and what was changed are in cars/997/LICENSE.md.",
+  "door": {
+    "about": "tuck: how far the skin sits inside its widest point by height, [v, mm], v = -1 at the bottom of the door and +1 at the beltline. corners: outline corner radii seen from the side, mm; all round except the near-square front bottom corner. rearSlant: how far the rear edge comes forward toward the bottom, as a fraction of the door's height (190 mm on a 600 mm door). topFrontCut: top front corner cut back to the mirror, as a fraction of the door's length. crown: front-to-back crown, mm.",
+    "tuck": [
+      [-1, 30],
+      [-0.73, 18],
+      [-0.33, 6],
+      [0.07, 1],
+      [0.27, 0],
+      [0.47, 4],
+      [0.67, 9],
+      [0.87, 37],
+      [1, 70]
+    ],
+    "corners": {"frontTop": 90, "rearTop": 90, "rearBottom": 120, "frontBottom": 6},
+    "rearSlant": 0.31666666666666665,
+    "topFrontCut": 0.07,
+    "crown": 8
+  },
+  "headlight": {
+    "about": "outline: half-width of the lens along its length as a fraction of the box's half-width, [u, fraction], u = -1 at the low front tip and +1 at the high rear end; egg-shaped, widest just behind the middle. bank: how much lower the outer edge sits, as a slope (0.1 is about 6 degrees).",
+    "outline": [
+      [-1, 0.35],
+      [-0.83, 0.66],
+      [-0.52, 0.87],
+      [-0.22, 0.96],
+      [0.09, 0.97],
+      [0.39, 0.95],
+      [0.69, 0.83],
+      [1, 0.48]
+    ],
+    "bank": 0.1
+  },
+  "taillight": {
+    "about": "band: [across, bottom, top] normalised to the shape's box, across = -1 at the inner end and +1 at the outer tip; it wraps round the rear corner, tallest near the inner end. surface: where the shell's tail-light surface is (rearmost x, normalised to the box) at each band row, at six heights from the bottom of the band to the top.",
+    "band": [
+      [-1.0, -0.54, 0.56],
+      [-0.86, -0.7, 0.97],
+      [-0.72, -0.82, 0.91],
+      [-0.58, -0.93, 0.85],
+      [-0.44, -0.96, 0.82],
+      [-0.3, -0.97, 0.79],
+      [-0.15, -0.99, 0.75],
+      [-0.01, -0.99, 0.72],
+      [0.13, -0.97, 0.66],
+      [0.27, -0.96, 0.6],
+      [0.41, -0.96, 0.53],
+      [0.55, -0.94, 0.44],
+      [0.69, -0.88, 0.33],
+      [0.83, -0.76, 0.23],
+      [0.97, -0.39, 0.08],
+      [1.0, -0.23, -0.02]
+    ],
+    "surface": [
+      [0.971, 0.961, 0.915, 0.868, 0.819, 0.771],
+      [0.977, 0.958, 0.885, 0.818, 0.714, 0.599],
+      [0.975, 0.954, 0.88, 0.802, 0.707, 0.581],
+      [0.967, 0.943, 0.87, 0.783, 0.696, 0.537],
+      [0.947, 0.913, 0.837, 0.749, 0.659, 0.498],
+      [0.914, 0.874, 0.799, 0.712, 0.614, 0.446],
+      [0.863, 0.832, 0.766, 0.669, 0.566, 0.398],
+      [0.801, 0.768, 0.687, 0.589, 0.497, 0.322],
+      [0.725, 0.689, 0.612, 0.522, 0.435, 0.256],
+      [0.62, 0.586, 0.517, 0.413, 0.317, 0.167],
+      [0.487, 0.449, 0.378, 0.275, 0.214, 0.063],
+      [0.315, 0.29, 0.229, 0.148, 0.076, -0.064],
+      [0.102, 0.081, 0.022, -0.035, -0.1, -0.205],
+      [-0.144, -0.155, -0.206, -0.261, -0.307, -0.36],
+      [-0.383, -0.502, -0.502, -0.524, -0.549, -0.576],
+      [-0.383, -0.502, -0.502, -0.524, -0.549, -0.576]
+    ]
+  },
+  "spoiler": {
+    "about": "lid-panel: a deep, flat, vented panel lying in the engine lid, as on the 997. The default is a plain aerofoil.",
+    "style": "lid-panel"
+  },
+  "accessoryBelt": {
+    "about": "Pulleys the serpentine belt runs round, [across, up, radius] normalised to the belt-drive box: crankshaft, generator, A/C compressor, power steering pump, coolant pump.",
+    "pulleys": [
+      [-0.107, -0.225, 0.39],
+      [0.714, 0.875, 0.31],
+      [-0.714, 0.875, 0.31],
+      [0.071, 0.975, 0.3],
+      [0.536, -0.6, 0.3]
+    ]
+  },
+  "tensioner": {
+    "about": "Chain tensioners below this height (mm) have their head at the bottom, those above it at the top: the crank line of the flat-six.",
+    "headDownBelow": 330
+  }
+}

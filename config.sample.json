@@ -1,0 +1,8 @@
+{
+  "CAR_DIR": "cars/997",
+  "MANUAL_DIR": "manual",
+  "DATA_DIR": "data",
+  "STATE_DIR": "state",
+  "EXPORTS_DIR": "exports",
+  "MANUAL_URL_PREFIX": "/manual/"
+}

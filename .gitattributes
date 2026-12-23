@@ -1,0 +1,4 @@
+# The third-party body model is kept byte for byte as downloaded: no line-ending conversion.
+app/public/models/** -text
+*.png binary
+*.bin binary
